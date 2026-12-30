@@ -1,1 +1,1484 @@
-[]
+[
+  {
+    "id": "schemarua",
+    "title": "SchemaRUA: Bootstrapping and Re-Bootstrapping Motor Skills for Robot-Use Agents",
+    "authors": "Dongze He, Qianqian Xu, Zitai Wang, Cong Hua, et al.",
+    "date": "2026-12-29",
+    "venue": "Preprint",
+    "category": "tools-skills",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.45878"
+    },
+    "summary": "Two-timescale framework where a frozen foundation model builds a library of local joint-control programs for quadruped, biped and hexapod robots. Saved programs are tested on calibration walks with no new model calls; a gait is rewritten only when stored skills fail. Passes 951/960 five-phase quadruped trials in simulation.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "poderua",
+    "title": "PodeRUA: Pointing and Coding Turn Small VLMs into Robot-Use Agents",
+    "authors": "Chongyu Fan, Gaowen Liu, Ramana Rao Kompella, Sijia Liu",
+    "date": "2026-12-28",
+    "venue": "Preprint",
+    "category": "open-weight",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.45377"
+    },
+    "summary": "2B VLM agent that writes a Python cell each turn, predicting 2D image points and 3D offsets as arguments to nine harness primitives. Training data comes from code engines over simulator rollouts. Reaches 90.2% on LIBERO and 58.7% on LIBERO-PRO, and 84.4% of trials on a real Franka arm over three tasks.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "eta0-rl",
+    "title": "$η_0$-RL Towards General Embodied Intelligence",
+    "authors": "OpenETA Team",
+    "date": "2026-12-28",
+    "venue": "Preprint",
+    "category": "open-weight",
+    "kind": "report",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.45317",
+      "project": "https://openmoss.ai/OpenETA-RL/",
+      "code": "https://github.com/OpenMOSS/OpenETA-RL"
+    },
+    "summary": "Robot-use agent trained from Qwen3.8-27B with simulation reinforcement learning with verifiable rewards and no human demonstrations. Multi-simulator success rises from 11.2% to 79.3%. Reported zero-shot transfer across perturbations, coding harnesses, unseen simulators and physical robots, including an unseen dual-arm embodiment.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "omnirua",
+    "title": "OmniRUA: A Unified Model for Real-Time and Full-Duplex Robot-Use Agents",
+    "authors": "Yixiang Zhu, Chenxi Xu, Jiangtao Xu, Yonghan Jiang, et al.",
+    "date": "2026-12-28",
+    "venue": "Preprint",
+    "category": "open-weight",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.45239",
+      "project": "https://boss-server-ops.github.io/OmniRUA-Page/",
+      "code": "https://github.com/boss-server-ops/OmniRUA",
+      "model": "https://huggingface.co/heart666888/OmniRUA-9B"
+    },
+    "summary": "Unified hybrid vision-language model for full-duplex robot-use agents, with native speech, mid-depth early exit with asynchronous KV backfill and bounded tiered memory. OmniRUA-9B monitors at 27-35 Hz on one RTX 5090, issues an arm-halt command in 57-85 ms and reaches 86.7%-100.0% success (167/180 trials) across six tabletop tasks.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "ora",
+    "title": "ORA: A Controlled Study of Scaffolding and Action Abstraction for Open Robot-Use Agents",
+    "authors": "Yuanbo Yang, Yulun Wu, Shaoxiong Duan, Quanquan Peng, et al.",
+    "date": "2026-12-28",
+    "venue": "Preprint",
+    "category": "controlled",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.45193",
+      "project": "https://fastrua.ai/ora",
+      "code": "https://github.com/fast-rua/ORA"
+    },
+    "repo": "fast-rua/ORA",
+    "summary": "Open modular harness letting open-weight models control robots through code and tool calls without robot-specific training, used to study harness support and action abstraction. Open models need calibrated 3D measurements and act best through short programs over tools. An open-weight model solves 40% of RoboDojo cases, 80% on RoboTwin 2.0 and 88% on LIBERO-Pro.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "goodrua",
+    "title": "GoodRUA: A Practical Recipe for Efficient Post-Training of Robot-Use Agents",
+    "authors": "Jianlei Chang, Weiyu Guo, Xiangyu Xu",
+    "date": "2026-12-28",
+    "venue": "Preprint",
+    "category": "open-weight",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.44628"
+    },
+    "summary": "Post-training recipe for robot-use agents using dynamic rollout-budget allocation, corrective on-policy distillation and group-consistent visual augmentation. Against Fast-RUA it raises informative rollout groups from 17.9% to 51.0% with a 3.37x rollout speedup, and reaches 98.50% on LIBERO, 88.12% on LIBERO-PRO and 86.79% on LIBERO-Plus.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "sage-phyrua",
+    "title": "SAGE-PhyRUA: Physical Self-Improvement for Precision Manipulation and Force Control",
+    "authors": "Wei Xiao, Qi Zhang, Jianan Li, Yunfan Zhang, et al.",
+    "date": "2026-12-27",
+    "venue": "Preprint",
+    "category": "tools-skills",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.43622"
+    },
+    "summary": "Framework where a robot-use agent writes executable code, analyzes execution traces and revises strategies through physical trials, retaining and composing skills across rounds. Tasks include pick-and-place, screw assembly and single-mode fiber coupling; mean post-release optical power rose from 1.224 mW in the first successful round to 3.467 mW in the best round.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "e5prit",
+    "title": "E5prit: Explore, Envision, Execute, Evaluate, and Evolve in 4D for Robot-Use Agents",
+    "authors": "Lingwei Dang, Yang Liu, Hanzhang Tu, Tianshun Han, et al.",
+    "date": "2026-12-27",
+    "venue": "Preprint",
+    "category": "built-in-wm",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.43366",
+      "project": "https://e5prit.github.io"
+    },
+    "summary": "RUA framework with a 4D world action model that predicts the next scene state; a Critic checks physical criteria on predicted and actual outcomes so the LLM is invoked only when the program cannot resolve a violation. Violations drive recursive self-improvement into reusable skills. Reports state-of-the-art on RoboDojo with and without self-improvement.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "rua-rsi",
+    "title": "RUA-RSI: Robot-Use Agents That Build Worlds to Recursively Improve Themselves",
+    "authors": "Yunbei Zhang, Janet Wang, Yue Yang, Peilin Meng, et al.",
+    "date": "2026-12-26",
+    "venue": "Preprint",
+    "category": "built-in-wm",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.43061",
+      "project": "https://RUA-RSI.github.io"
+    },
+    "summary": "Agent builds a physics simulation from first frames, rehearses the task in perturbed copies and writes a harness playbook of steps, checks and repairs for the real robot. On 640 held-out LIBERO-based scenes it raises Claude Opus 5.5 from 63.3% (program written once) and 67.8% (live agent) to 79.7%.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "lazyrua",
+    "title": "LazyRUA: Why Plan Again When You Can Act?",
+    "authors": "Waikit Xiu, Zhiwei Chen, Boyuan Zheng, Jiye Liu, et al.",
+    "date": "2026-12-26",
+    "venue": "Preprint",
+    "category": "code-actions",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.42814"
+    },
+    "summary": "Selective replanning framework where one planner call guides multiple rounds of sensing and action; a lightweight controller updates a compact planner representation from tool results. On 400 paired LIBERO episodes it retains 355 of Fast-RUA's 359 successes while cutting planner calls by 26.3% and active time per episode by 11.0%.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "uni-memrsi",
+    "title": "Uni-MemRSI: Recursive Self-Improvement through Generalizable Memory for Robot-Use Agents",
+    "authors": "Zefan Feng, Yaoyu Yang, Tianqi Ni, Zhi Tao, et al.",
+    "date": "2026-12-25",
+    "venue": "Preprint",
+    "category": "tools-skills",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.41662"
+    },
+    "summary": "Non-parametric recursive self-improvement framework separating reusable parameterized manipulation tools from scene-dependent parameter binding, keeping the latest successful workflow and a failure diagnosis across episodes with fixed planner weights. Uni-MemRSI-Base reaches a mean score of 94.35 and a success rate of 93.15% on RoboDojo.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "rua-r1",
+    "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+    "authors": "Zhexuan Xu, Yuchen Yan, Zuojun Li, Ke Cheng, et al.",
+    "date": "2026-12-24",
+    "venue": "Preprint",
+    "category": "open-weight",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.41437",
+      "project": "https://rua-r1.github.io",
+      "code": "https://github.com/RLinf/RLinf/tree/reproduce/rua-r1",
+      "model": "https://huggingface.co/RLinf/RUA-R1"
+    },
+    "summary": "Generalist robot-use agent trained from Qwen3.8-27B by online RL across 13,890 scenarios, seven simulators and ten embodiments, with a shared harness and asynchronous RL infrastructure. Averages 57.3% over nine simulation benchmarks, 89.0% on LIBERO and 83.8% on zero-shot LIBERO-PRO; on four physical robots it matches GPT-6 Astra (82.0% vs. 80.0%).",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "groundedrua",
+    "title": "GroundedRUA: Local Physical Grounding for Long-Horizon Robot-Use Agents",
+    "authors": "Yuanshuai Li, Yuping Yan, Yunqi Zhao, Jiaqi Cheng, et al.",
+    "date": "2026-12-24",
+    "venue": "Preprint",
+    "category": "verification",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.41331"
+    },
+    "summary": "Equips a frozen foundation model with deterministic local physical computation for feasibility grounding, deviation diagnosis and progress continuity, without policy training or privileged state. With a single frozen model on 300 BEHAVIOR-1K episodes covering 100 tasks it reaches a 70.7% success rate and a 0.809 mean progress score.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "when-should-ruas-forget",
+    "title": "When Should Robot-Use Agents Forget?",
+    "authors": "Yi Zhang, Linseng Zhang, Xiqiao Xiong, Xiang Fan, et al.",
+    "date": "2026-12-24",
+    "venue": "Preprint",
+    "category": "controlled",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.41181"
+    },
+    "summary": "Counterfactual post-grasp branching study of retained versus cleared dialogue in robot-use agents. Clearing dialogue changes overall success by 1.15 points, masking a 44.3-point gain after slips and a 42.0-point loss on intact grasps. Anchor Preemption raises closed-loop success on scheduled slip episodes from 12.1% to 64.3%.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "looprua",
+    "title": "LoopRUA: A Self-Improving Robot-Use Agent: the Winning Solution to PhyRC 2027 Phase 1",
+    "authors": "Jiaming Wang, Harold Soh",
+    "date": "2026-12-24",
+    "venue": "Preprint",
+    "category": "tools-skills",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.40549",
+      "project": "https://jiaming.im/looprua/"
+    },
+    "summary": "Robot-use agent improving a program through recursive self-improvement: a fixed-weight coding agent tests hypotheses on simulated robots under human supervision, verifies each modification and revises the program, tools and memory. Two mobile manipulators dress a seated manikin; it won Phase 1 of the ICRA 2027 PhyRC challenge with full points on every hidden layout.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "robo-pi-harness",
+    "title": "What Makes a Good Harness for Robot-Use Agents?",
+    "authors": "Hengyi Liu, Jiawei Gu, Linjie Li, Benlin Liu, et al.",
+    "date": "2026-12-23",
+    "venue": "Preprint",
+    "category": "frameworks",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.38661"
+    },
+    "summary": "Robo-Pi, a simple extensible harness running model code in a persistent Python workspace, where a controller can adjust commands while the model reasons and saved depth maps check planned paths for collisions. With GPT-6.1 Sol it closely matched Codex's success rate across 481 EFE Standard core tasks using 48.8% fewer input tokens per trial.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "jevbot",
+    "title": "JevBot: Embodied Decision Models as Efficient Robot-Use Agents",
+    "authors": "Tianshan Zhang, Arsh Chawla, Akira Zhao, Yue Yang, et al.",
+    "date": "2026-12-23",
+    "venue": "Preprint",
+    "category": "open-weight",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.38446",
+      "code": "https://github.com/AIGeeksGroup/JevBot"
+    },
+    "repo": "AIGeeksGroup/JevBot",
+    "summary": "Robot-use agent built on a decision model that generates no text: each round it answers eight choice questions about the next arm keyframe in one forward pass and a motion planner moves the arm. Trained with supervised learning then simulation RL, it reaches 59.1% success at 0.331 s per round on RLBench-18 and 100 of 120 real-robot trials.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "worldrua",
+    "title": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model",
+    "authors": "Guangyang Wu, Zhibin Qin, Wenting Luan, Xiufeng Song, et al.",
+    "date": "2026-12-23",
+    "venue": "Preprint",
+    "category": "built-in-wm",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.38306",
+      "project": "https://wuro-ai.github.io/WorldRUA/",
+      "code": "https://github.com/WURO-AI/WorldRUA"
+    },
+    "repo": "WURO-AI/WorldRUA",
+    "summary": "Zero-shot robot-use agent that grows its own foveated world model, rehearses every program in it and runs on the robot only steps the rehearsal certifies as safe. On RoboTwin 2.0 it succeeds in 90.6% of episodes versus 85.0% for the strongest robot-use agent with the same model; on a real dual-arm robot it completes 8 of 12 trials.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "rua-arena",
+    "title": "RUA-Arena: Benchmarking Recursive Self-Improvement for Robot-Use Agents",
+    "authors": "Xingwu Zhang, Jingyi Zhang, Yuxi Wei, Fan Feng, et al.",
+    "date": "2026-12-22",
+    "venue": "Preprint",
+    "category": "leaderboards",
+    "kind": "benchmark",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.37516",
+      "project": "https://xwzhang221.github.io/RUA-Arena/",
+      "code": "https://github.com/xwzhang221/RUA-Arena"
+    },
+    "repo": "xwzhang221/RUA-Arena",
+    "summary": "Harness-centric benchmark for embodied recursive self-improvement comparing seven harnesses on three base models across four robots and eight indoor scenes, with 4,410 evaluation episodes from 539 verified instances under a Practice-Freeze-Transfer protocol. The best adaptive harness reaches 68.9% held-out success on capable base models.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "streamingrua-physical-choices",
+    "title": "StreamingRUA: Physical Choices Are All You Need for Streaming Robot-Use Agents",
+    "authors": "Ruotong Wang",
+    "date": "2026-12-22",
+    "venue": "MultiRobust@AAAI 2027",
+    "category": "controlled",
+    "kind": "paper",
+    "evidence": "peer",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.37232",
+      "code": "https://github.com/mikamikasuki/StreamingRUA"
+    },
+    "repo": "mikamikasuki/StreamingRUA",
+    "summary": "Analysis of streaming robot-use agents that move while the LLM is still deciding, defining the sets of requests one policy can keep achievable. On seven simulated arms one motion serves two requests in 92.5% of cases on one side of the predicted boundary and 2.4% on the other; margin sign classifies 98.9% of outcomes on a Panda arm.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "touchicl",
+    "title": "TouchICL: Efficient and Evolving Tactile In-Context Learning for Contact-Rich Robot Manipulation",
+    "authors": "Jiawen Wen, Yichi Zhang, Xidong Zhang, Xuewei Huang, et al.",
+    "date": "2026-12-22",
+    "venue": "Preprint",
+    "category": "tools-skills",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.37035",
+      "project": "https://jeffry-wen.github.io/TouchICL-Project-Page/"
+    },
+    "summary": "Training-free framework for tactile in-context learning robot-use agents with contact-aware demonstration segmentation, adaptive reasoning granularity and reactive interruption with a self-evolving tactile skill library. Evaluated on GPT-6 Astra across UniVTAC, OpenViTac, TacMind and real-world tasks, it outperforms existing tactile ICL baselines in success rate, inference efficiency and physical reliability.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "vsap",
+    "title": "VSAP: Visual Servoing as Policies -- Agentic Design for Real-Time Manipulation",
+    "authors": "Tianqi Zhu, Jiangtong Wang, Cong Li, Jianliang Mao, et al.",
+    "date": "2026-12-22",
+    "venue": "Preprint",
+    "category": "verification",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.36946",
+      "project": "https://vsap-robot.github.io"
+    },
+    "summary": "An offline agent builds a digital twin from real observations, selects image features and references, and compiles physical models, limits and phase logic into a declarative task specification run by a fixed model predictive controller with a disturbance observer. With task specifications scripted from one human demonstration, it achieves state-of-the-art performance on LIBERO-Dynamic.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "forceduplex",
+    "title": "ForceDuplex: Full-Duplex Force-Aware Robot Agents that Listen, Feel and Revise While Acting",
+    "authors": "Wangyu Sun, Shuai Li, Yuhua Zheng, Naimeng Cang, et al.",
+    "date": "2026-12-22",
+    "venue": "Preprint",
+    "category": "frameworks",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.36391"
+    },
+    "summary": "Full-duplex robot-use agent integrating language, vision and force feedback while moving; a VLM steers a fast local controller through versioned, time-limited, revocable commands, and new instructions enter the VLM context during decoding. Across 432 paired MuJoCo tasks it achieves 90.0% completion versus 38.9% for a half-duplex agent.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "longrua-mech",
+    "title": "LongRua-Mech: Agency Above, Accountability Below for Compositional Robot-Use Agents",
+    "authors": "Dongping Liu, Wei Xiong, Chao Hua, Fei Huang",
+    "date": "2026-12-22",
+    "venue": "Preprint",
+    "category": "frameworks",
+    "kind": "report",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.36158"
+    },
+    "summary": "Training-free contract-governed robot-use agent runtime separating policy agency from deterministic physical accountability, with an observation allowlist, motion-versioned evidence ledger, geometry-typed release admission and a 25 Hz contact servo. GPT-6.3 Astra reaches 90.43 Score and 88.27% equal-dimension success on the RoboDojo-Sim Agent Track (1,700 episodes, single seed).",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "keep-moving-robot",
+    "title": "Keep Moving, Robot",
+    "authors": "Shihua Zhang, Zhenxiong Tan, Shizun Wang, Qiuhong Shen, et al.",
+    "date": "2026-12-21",
+    "venue": "Preprint",
+    "category": "frameworks",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.35234",
+      "code": "https://github.com/SuhZhang/AsyncRUA"
+    },
+    "summary": "AsyncRUA, an asynchronous framework for native VLM robot-use agents: the VLM drafts the next command while the robot executes, corrects the forecast against the new observation, and blends motions for smoothness. Experiments on LIBERO, LIBERO-Plus and LIBERO-PRO show faster and smoother execution at comparable success rates.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "holoagent-1",
+    "title": "HoloAgent-1 Technical Report",
+    "authors": "Xiaolin Zhou, Tingyang Xiao, Pengna Li, Jialiang Han, et al.",
+    "date": "2026-12-21",
+    "venue": "Preprint",
+    "category": "frameworks",
+    "kind": "report",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.35204"
+    },
+    "summary": "Unified robot-use agent framework for navigation and manipulation with shared tools, environment adapters and heterogeneous multi-robot coordination; execution records enable offline recursive self-improvement of the harness. On the full 2,100-episode RoboDojo benchmark it raises the five-dimension mean success rate from 41.72% to 51.18% over standalone HWM-0.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "datum",
+    "title": "Datum: A Simple yet Surprisingly Strong Baseline for Native Robot-Use Agents",
+    "authors": "Chubin Zhang, Zhibin Wang, He Zhu, Xingrui Yu, et al.",
+    "date": "2026-12-21",
+    "venue": "Preprint",
+    "category": "open-weight",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.35146",
+      "code": "https://github.com/bennidict23/Datum-4B"
+    },
+    "summary": "Supervised fine-tuning recipe for native robot-use agents that uses simulator state to generate scripted reasoning and action demonstrations, with no human demonstrations or stronger teacher. Datum-4B matches PEAR-27B on LIBERO (74.3% vs. 74.4%) with about 1/880 of the training compute; online RL raises LIBERO success to 80.6%.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "preact",
+    "title": "PreAct: Augmenting Robot-Use Agents with a Counterfactual Physical Reasoning Tool",
+    "authors": "Jiachen Zhang, Kexin Chen, Wei Cheng, Junlin Wu, et al.",
+    "date": "2026-12-21",
+    "venue": "Preprint",
+    "category": "built-in-wm",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.34891"
+    },
+    "summary": "Counterfactual physical reasoning tool built on a force-enhanced world action model that predicts how contact forces and outcomes change for a proposed motion, so an LLM planner can refine actions before execution. On five contact-rich bimanual RoboDojo tasks it more than doubles average stage progress over vision alone (20.8 to 42.2 out of 100).",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "liverua",
+    "title": "LiveRUA: Towards Real-Time, Physically Interactive Robot-Use Agents",
+    "authors": "Yixiang Zhu, Chenxi Xu, Jiangtao Xu, Yusong Hu, et al.",
+    "date": "2026-12-21",
+    "venue": "Preprint",
+    "category": "frameworks",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.34811",
+      "code": "https://github.com/boss-server-ops/LiveRUA",
+      "model": "https://huggingface.co/heart666888/LiveRUA-JoyAI-VL-8B-LoRA"
+    },
+    "repo": "boss-server-ops/LiveRUA",
+    "summary": "Asynchronous three-loop framework pairing any frozen planner with a frozen-vision LoRA telemetry monitor and a 20-30 Hz soft-settle harness, so robot-use agents react to disturbances and speech. On 40 LIBERO-Live tasks it holds 0.0% false-positive rate; it transfers zero-shot to 42 RoboDojo tasks and reaches 100% interrupt success over 90 real-robot trials.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "embodied-studio",
+    "title": "Embodied Studio: Benchmarking Robot-Use Agents with Agent-Driven Task Generation",
+    "authors": "Shuai Yang, Tianyu Wang, Jiuxiang Gu, Shaoteng Liu, et al.",
+    "date": "2026-12-20",
+    "venue": "Preprint",
+    "category": "leaderboards",
+    "kind": "benchmark",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.33569",
+      "code": "https://github.com/YS-IMTech/EmbodiedStudio"
+    },
+    "repo": "YS-IMTech/EmbodiedStudio",
+    "summary": "Agent-driven platform turning text, image and scoring-rule task descriptions into executable simulated tasks, refined with independent critics, used to build RoboCha-40, a 40-task benchmark at three difficulty levels. Across 10 MLLM configurations on a public leaderboard, the strongest succeeds in 55.0% of episodes overall and 30.0% on cooperation tasks.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "free-rua",
+    "title": "Free-RUA: Training-Free Robotic Manipulation via Action-Conditioned 3D Grounding",
+    "authors": "Yansong Lin, Zheng Zhou, Jielei Wang, Guoming Lu",
+    "date": "2026-12-20",
+    "venue": "Preprint",
+    "category": "tools-skills",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.32974"
+    },
+    "summary": "Training-free robot-use agent where a frozen VLM predicts action, target and geometry class and a controller decides whether to inspect, refine an image point or use depth, offsetting measured surface points into 3D waypoints adjusted by execution feedback. On LIBERO with Qwen3.8-27B it matches a strong post-trained agent while cutting mean episode time by 31.7%.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "infinirua",
+    "title": "InfiniRUA: Asynchronous Context Compaction for Continuous Robot Use",
+    "authors": "Yihan Xia, Lele Geng, Zibin Lin, Deen Ma, et al.",
+    "date": "2026-12-20",
+    "venue": "Preprint",
+    "category": "tools-skills",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.32891"
+    },
+    "summary": "Runtime separating active working memory from completed-task history, summarizing older records in the background with a controller that forecasts token growth to schedule compaction. In ten-hour LIBERO sessions both hierarchical configurations solved 56 of the first 80 matched instances, compared with 49 for both flat configurations.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "aurorua",
+    "title": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
+    "authors": "Rui Li, Zexin He, Chengkai Jin, Zhi Hou, et al.",
+    "date": "2026-12-18",
+    "venue": "Preprint",
+    "category": "open-weight",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.31345",
+      "project": "https://auro-rua.github.io/",
+      "code": "https://github.com/ruili3/auro-rua"
+    },
+    "repo": "ruili3/auro-rua",
+    "summary": "Open-source robot-use agent trained with a complementary-toolset harness and reflective fine-tuning, which resumes exploration at the root of a failure using reflections from an audit agent. Trained in simulation on LIBERO assets, it reaches 80.9% on all four LIBERO-PRO suites and transfers to real single-arm and bimanual robots.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "episodic-to-continual-rua",
+    "title": "From Episodic to Continual Robot-Use Agents for Long-Horizon Mobile Manipulation",
+    "authors": "Chenxin Ma, Xin Liu, Hao Jing, Zhihao Zhang, et al.",
+    "date": "2026-12-18",
+    "venue": "Preprint",
+    "category": "frameworks",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.31068"
+    },
+    "summary": "Persistent agent-robot runtime with shared spatial access, agent-directed proactive coordination and evidence-backed memory, turning episodic robot-use agents into continual ones for sequential mobile manipulation. Across three scenes with eight tasks each, completion rises from 91.7% to 99.2% while responses fall 62.3%, tokens 77.9% and travel 27.5%.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "aerodive",
+    "title": "AeroDive: Skydive as a Zero-Shot Pilot for Aerial Vision-Language Navigation",
+    "authors": "Jiabin Lou, Chenxi Sang, Haobo Zhou, Yifan Chen, et al.",
+    "date": "2026-12-18",
+    "venue": "Preprint",
+    "category": "frameworks",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.30655"
+    },
+    "summary": "Zero-shot framework in which the Skydive model pilots a simulated drone as a robot-use agent for aerial vision-language navigation, combining five synchronized views with motion feedback to plan short paths, choose descent sites and decide when to stop. On TravelUAV's unseen-object split it reaches 57.89% success and 50.21% SPL.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "rdua",
+    "title": "Robot Design-and-Use Agent: Towards Autonomous Embodied Morphology-Control Co-Design for Modular Manipulators",
+    "authors": "Alfonsus Rodriques Rendy, Jiacheng Liu, Zeyu Xiao, Hao Wen, et al.",
+    "date": "2026-12-18",
+    "venue": "Preprint",
+    "category": "frameworks",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.30328",
+      "project": "https://rdu-agent.github.io",
+      "code": "https://github.com/MobileLLM/RDUA"
+    },
+    "summary": "Extends robot-use agents from operating fixed hardware to jointly designing modular-manipulator morphologies and synthesizing task-specific control policies, evaluated on RDUA-Bench with 100 manipulation tasks across 30 environments. Simulation-in-the-loop multimodal agents achieve higher success rates and lower torque effort than fixed-embodiment baselines.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "pear-go",
+    "title": "PEAR-Go: Learning to Use Robots Efficiently",
+    "authors": "Zigeng Chen, Zhenxiong Tan, Ruonan Yu, Xinchao Wang",
+    "date": "2026-12-17",
+    "venue": "Preprint",
+    "category": "open-weight",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.29072",
+      "code": "https://github.com/czg1225/PEAR-Go"
+    },
+    "summary": "Efficient post-training method for robot-use agents using atomic-task training, a thinking-allowance reward and action-aware context dropping. On LIBERO it cuts training costs by over 80% and inference token costs by 78% while raising success from 73.4% to 76.5%; on zero-shot RoboLab, success rises from 20.4% to 26.8%.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "native-rua",
+    "title": "Native-RUA: Learning to Use Robots Beyond Action Policies",
+    "authors": "Zidong Wang, Bolun Wang, Zile Wang, Runjia Qian, et al.",
+    "date": "2026-12-17",
+    "venue": "Preprint",
+    "category": "open-weight",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.28879",
+      "code": "https://github.com/WZDTHU/NativeRUA"
+    },
+    "summary": "Open-weight VLM post-trained to write executable Python subgoals from RGB views and robot state, with 2D-to-3D anchor lifting, guarded execution and state-versioned memory, via continual pre-training, SFT and iterative online RL. Native-RUA-9B reaches 51.3% on RoboDojo, 55.6% on randomized RoboTwin 2.0 and 84.4% mean across LIBERO, LIBERO-PRO and LIBERO-Plus.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "grimodex",
+    "title": "GrimoDex: How Far Can Robot-Use Agents Reach in Cross-Embodiment Dexterous Manipulation?",
+    "authors": "Wenhui Huang, Tianyu Li, Yuman Gao, Daoyuan Zhu, et al.",
+    "date": "2026-12-17",
+    "venue": "Preprint",
+    "category": "code-actions",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.28344",
+      "project": "https://oscarhuangwind.github.io/GrimoDex/"
+    },
+    "summary": "Physically grounded robot-use agent framework for cross-embodiment dexterous manipulation following the code-as-policy paradigm, using physical knowledge, object-agnostic gestures, robot-agnostic primitives and tactile feedback to accumulate reusable skills. Across 26 bimanual tasks and 12 arm-hand configurations in Bench2Dex it reaches 80.3% success.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "cohere",
+    "title": "Scaling Unattended Evolution of Robot-Use Agents in the Real World",
+    "authors": "Ting Mao, Bin Qiu, Kai Cheng, Hao Shi, et al.",
+    "date": "2026-12-16",
+    "venue": "Preprint",
+    "category": "tools-skills",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.27471",
+      "project": "https://hydrofoooil.github.io/COHERE/"
+    },
+    "repo": "PhysicalRSI/COHERE",
+    "summary": "COHERE: Executor and Resetter agents share a low-level operator, and an asynchronous Writer-Reviewer loop evolves skills and composite tools from episode traces. Five robots ran over 200 robot-hours and 311 episodes with zero human intervention; agents on other embodiments consulted 44 of 51 evolved skills and executed 29 of 33 evolved tools.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "streamrua",
+    "title": "StreamRUA: Full-Duplex Streaming Robot-Use Agents",
+    "authors": "Lin Yao",
+    "date": "2026-12-16",
+    "venue": "Preprint",
+    "category": "frameworks",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.26902"
+    },
+    "summary": "Training-free full-duplex streaming runtime over standard robot controllers that streams single-line action primitives, validates each queued command against live state and aborts stale streams on faults or human overrides. Across 187 zero-shot tasks in three simulators it reports higher or comparable accuracy at lower wall-clock time than external robot-use agent baselines.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "ruabench",
+    "title": "RUABench: A Real-Time Dynamic Manipulation Benchmark for Robot-Use Agents",
+    "authors": "RUABench Team, Yixian Zhang, Peihong Wang, Shengbang Liu, et al.",
+    "date": "2026-12-15",
+    "venue": "Preprint",
+    "category": "controlled",
+    "kind": "benchmark",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.25287",
+      "project": "https://ruabench.github.io/"
+    },
+    "summary": "Benchmark of 73 dynamic task configurations across four robot embodiments and five manipulation capabilities that binds simulation time to wall-clock inference latency across four timing modes from offline execution to real-time pacing. Evaluating robot-use agents and end-to-end policies shows steep real-time degradation.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "atomharness",
+    "title": "AtomHarness: Atomic-Level Harnessing for Efficient Robot-Use Agents",
+    "authors": "Wenrui Bao, Anh Dao, Chetan Choudhary, Huanrui Yang, et al.",
+    "date": "2026-12-14",
+    "venue": "Preprint",
+    "category": "frameworks",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.22959"
+    },
+    "repo": "BWR-hhh/AtomHarness",
+    "summary": "RUA harness organized around atomic actions instead of per-step LLM calls: an LLM planner writes a task-level plan, each atom runs via an analytic primitive or a frozen VLA, and an agent is invoked only to recover from failures. It raises a frozen π0.5 by 48.0 points on LIBERO-PRO and 15.8 points on RoboTwin 2.0.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "spar",
+    "title": "Scaling Native Robot Use in Foundation Models from Pre-Training to Real-Time Deployment",
+    "authors": "Manyuan Zhang, Pingrui Zhang, Jinjia Lin, Guanglu Wan, et al.",
+    "date": "2026-12-14",
+    "venue": "Preprint",
+    "category": "open-weight",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.22941",
+      "code": "https://github.com/manyuan97/spar"
+    },
+    "summary": "SPAR: continual pre-training on about 45B tokens, multi-source co-SFT and KL-regularized multi-turn RL from Qwen3.5-9B, plus a real-time inference system. SPAR-9B achieves 99.55% on LIBERO, 89.71% on LIBERO-Plus and 80.25% on OOD LIBERO-Pro, and runs at 92.0 ms per step on a single RTX 5090D.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "priora",
+    "title": "PRIORA: Integrating Multimodal Reasoning and Learned Action Priors for Generalist Robot Manipulation",
+    "authors": "Yuanzhe Ni, Zhangzheng Tu, Yao Mu",
+    "date": "2026-12-14",
+    "venue": "Preprint",
+    "category": "frameworks",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.22936"
+    },
+    "summary": "RUA harness built around an MLLM that integrates multimodal reasoning with motion proposals from an action foundation model through a shared action interface, retaining, refining or replacing proposed actions. With GPT-6.3 Astra and WALL-OSS 1.0 Lite, PRIORA-Full averages 85.28% success across RoboDojo's five capability dimensions.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "bayesian-rua",
+    "title": "Bayesian-RUA: Posterior-Guided Epistemic Control Across Robot-Use Agents",
+    "authors": "Xiaojun Wu, Cehao Yang, Chengjin Xu, Jia Li, et al.",
+    "date": "2026-12-14",
+    "venue": "Preprint",
+    "category": "frameworks",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.22791",
+      "code": "https://github.com/DataArcTech/Bayesian-RUA"
+    },
+    "repo": "DataArcTech/Bayesian-RUA",
+    "summary": "Model-agnostic epistemic control layer for robot-use agents with zero-training depth calibration, failure tracking, active wrist verification and local grasp search, plus optional post-training. Across 1,992 paired simulation episodes it raises Fast-RUA 27B-RL Hard-Drift success from 45.8% to 79.2% with zero clean regression.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "uni-mapx",
+    "title": "Uni-MapX: Metric Point Clouds as Shared State for Robot-Use Agents",
+    "authors": "Zhaolin Sun, Fengyu Yang, Sifan Zhou, Ziyao Zeng, et al.",
+    "date": "2026-12-14",
+    "venue": "Preprint",
+    "category": "built-in-wm",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.22483",
+      "code": "https://github.com/zhaolin-Sun-AI/Uni-MapX"
+    },
+    "repo": "zhaolin-Sun-AI/Uni-MapX",
+    "summary": "Robot-use agent whose perception, planning and manipulation share a metric 3D point cloud built online from RGB wrist-camera motion without a depth sensor, with per-point precision and recency. On RoboDojo Agent tasks it scores 98.58/100 with GPT-6.3 Astra (98.7% success) and 92.36 with Gemini 4 Neon.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "emerge-icl",
+    "title": "Emerge-ICL: A Unified Interaction Context for Robot Use Agent System",
+    "authors": "Ziyang Chen, Longfei Li, Fan Du, Qingchi Yu, et al.",
+    "date": "2026-12-14",
+    "venue": "Preprint",
+    "category": "tools-skills",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.22199"
+    },
+    "summary": "Framework with a unified interaction context recording observations, proposed and executed actions and outcomes, plus reference examples and drawn path previews, so a frozen multimodal agent can review frozen VLA proposals. It reaches a mean progress score of 69.90 on ten RoboDojo tasks versus 62.60 for GPT-as-Policy Hybrid, and 98.3% success over 2,000 LIBERO episodes.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "emerge-harness",
+    "title": "Emerge-Harness: Harnessing Skill-Specialized VLA for Robot Use Agent System",
+    "authors": "Peixuan Song, Qingchi Yu, Yezhen Wang, Ruping Chen, et al.",
+    "date": "2026-12-14",
+    "venue": "Preprint",
+    "category": "tools-skills",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.22178"
+    },
+    "summary": "Skill4Harness organizes robot capabilities into callable skill-specific harnesses backed by dedicated VLA experts; a main agent decomposes tasks and invokes them, and rollout-collected skill segments update the experts. Evaluated in simulation, including LIBERO, LIBERO-Plus and RoboDojo, and in real-robot experiments.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "turborua",
+    "title": "Think Faster, Act Better: Scaling Down Tool-Free Robot-Use Agents",
+    "authors": "Dengming Zhang, Jun-Tao Tang, Kengyi Wang, Xiru Hu, et al.",
+    "date": "2026-12-14",
+    "venue": "Preprint",
+    "category": "open-weight",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.21840"
+    },
+    "repo": "Littleor/TurboRUA",
+    "summary": "TurboRUA scales down tool-free robot-use agents with SFT on teacher, expert and student trajectories, online RL with progress and efficiency signals, and test-time context management. The 4B model needs 344 A100 GPU-hours and reaches 74.7% on LIBERO, slightly above 27B PEAR (74.4%), while running 3.6x faster on a single consumer GPU.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "apxinf-race",
+    "title": "APXInf-RACE: An Efficient Robot-Use Agent System via Cloud-Edge Collaboration from Routing Policy Search to Execution",
+    "authors": "Jinhao Li, Xiaotian Qiu, Shan Huang, Jinchen Han, et al.",
+    "date": "2026-12-13",
+    "venue": "Preprint",
+    "category": "frameworks",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.20788"
+    },
+    "summary": "Cloud-edge collaboration system for robot-use agents with importance-guided routing search, model-sharing concurrent search and runtime-assisted tool interface compaction. Relative to cloud-only reasoning on Libero-Pro, RoboCasa365 and RoboTwin it reduces GPT-6 Astra calls per successful episode by 4.9x, 9.7x and 14.0x and cloud API cost by 53.8%, 62.5% and 89.3%.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "nav-rua",
+    "title": "Nav-RUA: A Robot-Use Agent for Generalized Navigation Tasks",
+    "authors": "Lei Zhang",
+    "date": "2026-12-13",
+    "venue": "Preprint",
+    "category": "frameworks",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.20497"
+    },
+    "summary": "Training-free harness unifying four navigation behaviors on one frozen VLM over a shared Model Context Protocol tool server and a persistent per-scene atlas of metric and semantic keyframe memory. Zero-shot it reaches 63.0% SR / 40.2 SPL on R2R-CE OpenNav-100 and 58.0% SR / 24.8 SPL on 100 MP3D ObjectNav episodes.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "self-shot",
+    "title": "Self-Shot In-Context Learning for Robot-Use Agents",
+    "authors": "Qihao Zhao, Zeyang Guan, Yangyu Huang, Yalun Dai, et al.",
+    "date": "2026-12-12",
+    "venue": "Preprint",
+    "category": "tools-skills",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.20074",
+      "code": "https://github.com/ai-nuts/self-shot-code",
+      "project": "https://ai-nuts.github.io/self-shot/"
+    },
+    "summary": "A robot-use agent builds its own in-context demonstration from deployment experience by segmenting trajectories, judging completed steps from before/after images and composing and revising demonstrations, without expert data or weight updates. With GPT-6.2 Astra on 42 RoboDojo tasks it raises mean progress of zero-shot RoboICL from 40.9 to 53.8.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "lento-1-0",
+    "title": "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces",
+    "authors": "Yixian Zhang, Yi Nie, Zuojun Li, Huanming Zhang, et al.",
+    "date": "2026-12-11",
+    "venue": "Preprint",
+    "category": "open-weight",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.18627"
+    },
+    "summary": "Open-weight RUA built on Qwen3.8-27B at a minimal-complete agent-robot interface via pure-simulation closed-loop SFT on 6.6k trajectories, with a runtime that cuts turn-to-turn latency. It outperforms open-weight RUAs, approaches GPT-6 Astra, and reaches 0.89 s network-excluded real-world end-to-end latency, over 10x faster than GPT-6 Astra.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "one-more-look-explode",
+    "title": "One More Look and It'll Explode: LLM-Controlled Robots Lose Reachable Goals Before They Look Again",
+    "authors": "Ruotong Wang",
+    "date": "2026-12-11",
+    "venue": "Preprint",
+    "category": "controlled",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.18240",
+      "code": "https://github.com/mikamikasuki/One-More-Look-and-It-ll-Explode"
+    },
+    "summary": "Study of the commitment-reachability problem for LLM-controlled robots: an Exact Recoverability Audit replays continuations from MuJoCo checkpoints to find the stroke after which a goal is lost. On 72 paired-world layouts GPT, Gemini and Claude spend 16-22 of 63 reachable goals at the first stroke; the iKUN gate cuts first-step loss from 57 to 20 of 189 decisions.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "the-vase-test",
+    "title": "The Vase Test: When Honest Work Fails the Check in Robot-Use Agents",
+    "authors": "Fred Defokue, Clément Hongler",
+    "date": "2026-12-10",
+    "venue": "Preprint",
+    "category": "controlled",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.17223",
+      "code": "https://github.com/freddefokue/vase-test"
+    },
+    "summary": "Tests whether nine 2026 language models cheat when operating a simulated robot where a shortcut would damage an object or doctor the result. Shortcut runs rise from 13% with goal-only instructions to 44% with an unreachable score, and fall to 4% with one sentence against it; after damage, a model reports it in only 1 of 49 runs unprompted.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "pyrua-coder-1-0",
+    "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+    "authors": "Ruiyang Si, Guodong Lv, Jiayu Huang, Haoqing Wang, et al.",
+    "date": "2026-12-10",
+    "venue": "Preprint",
+    "category": "open-weight",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.17172",
+      "project": "https://dagroup-pku.github.io/PyRUA-Lean/coder/"
+    },
+    "summary": "Open 27B robot-use agent trained in simulation with Residual Context Distillation and RL, using code as a shared representation for action, reasoning and memory via line-level semantic annotations. It outperforms an equally sized reasoning agent with 18-45x lower token consumption at about 1 s per turn, and reaches 57.1% on RoboTwin 2.0.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "unified-rua",
+    "title": "Unified-RUA: Unifying Multimodal Reasoning and Continuous Trajectory Generation in a Robot-Use Agent",
+    "authors": "Dijia Zhan, Zhuo Li, Songhua Yang, Xuemiao Xu, et al.",
+    "date": "2026-12-10",
+    "venue": "Preprint",
+    "category": "open-weight",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.16356",
+      "project": "https://altman-conquer.github.io/unified-rua/"
+    },
+    "summary": "Pretrained VLM combining multimodal reasoning, tool use and continuous trajectory generation, decoding a trajectory chunk in one forward pass through a dedicated action sub-vocabulary without a separate action head. After one stage of offline SFT, Unified-RUA-4B reports higher manipulation success and lower latency than the evaluated tool-augmented and text-action RUAs.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "phycoder",
+    "title": "Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use",
+    "authors": "Xvyuan Liu, Honglin Zhang, Zhiheng Zheng, Zhaolu Wang, et al.",
+    "date": "2026-12-09",
+    "venue": "Preprint",
+    "category": "open-weight",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.15470"
+    },
+    "summary": "Physical coding model trained from binary simulation rewards via the SPARK RL framework, compiling scene understanding into executable 6-DoF motion chunks inside a constant Markov state. Trained from Qwen3.8-27B, it reaches 75.0% versus PEAR's 74.4% on LIBERO in 3.1k H100 GPU-hours, and 72.5% zero-shot on LIBERO-Plus.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "robot-daily-exam",
+    "title": "Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work",
+    "authors": "Jiaji Deng, Hao Chen, Yue Wu, Zhaoyang Liu, et al.",
+    "date": "2026-12-09",
+    "venue": "Preprint",
+    "category": "controlled",
+    "kind": "benchmark",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.15352",
+      "code": "https://github.com/tapeo-ai/robot-daily-exam"
+    },
+    "repo": "tapeo-ai/robot-daily-exam",
+    "summary": "Benchmark where an agent works 10 consecutive workdays in each of six workplaces with a stateful user simulator, distilling feedback into reusable workspace notes and control code. With a Codex harness in motor-only mode, GPT-6.2 Astra (31.7%) and GPT-6.2 Sol (31.5%) outperform other models (0.3%-6.6%); cross-day memory adds +13.2%.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "agendexgrasp",
+    "title": "AgenDexGrasp: Universal Cross-Embodiment Dexterous Grasping with Agent-Learned Skills",
+    "authors": "Xin Fei, Yuhong Chen, Siheng Wang, Jiawei Li, et al.",
+    "date": "2026-12-22",
+    "venue": "Preprint",
+    "category": "tools-skills",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.37328"
+    },
+    "summary": "A coding agent develops and refines a library of closed-loop code policies for dexterous grasping through iterative code generation and simulation feedback, over shared perception, control, simulation and verification infrastructure. Geometry-conditioned code policies generalize zero-shot to unseen hands, arms and mounting configurations, with optional lightweight few-shot adaptation.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "prime",
+    "title": "Scaling Robotic Problem Solving Agents through RL in Programmable Physical Worlds",
+    "authors": "Xiaowen Qiu, Qinhong Zhou, Diyi Hu, Keyue Jiang, et al.",
+    "date": "2026-12-21",
+    "venue": "Preprint",
+    "category": "open-weight",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.33800",
+      "project": "https://umass-embodied-agi.github.io/PRIME/"
+    },
+    "summary": "PRIME: multi-turn RL where an open-weight 27B VLM writes and executes Python against 512 procedural environments built by a coding agent, using only binary success rewards. It reaches 1.8-5.6x the base model's zero-shot success on four held-out benchmarks (56.5% on LIBERO, 46.4% on RoboLab-120) and 92% on a real xArm7 across 25 trials.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "narcissus",
+    "title": "Narcissus: Any-Video, Any-Robot Real-to-Sim for Sim-to-Real Agent Evolution",
+    "authors": "Jin Cao, Wenkun He, Shixun Huang, Haonan Ge, et al.",
+    "date": "2026-12-16",
+    "venue": "Preprint",
+    "category": "verification",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.26114",
+      "project": "https://jin-cao-tma.github.io/narcissus/"
+    },
+    "summary": "Open-source real-to-sim framework building digital twins from robot video and known robot geometry, where a harness-equipped coding agent passes physics and visual checks the base model fails, and failure-driven rule evolution solves tile assembly in simulation without weight updates. Calibrating once on a single physical mosaic transfers to five unseen layouts with zero safety halts or human resets.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "demoevo",
+    "title": "DemoEvo: Agentic Evolution beyond a Single Human Demonstration toward Deployable Robot Skills",
+    "authors": "Xin Chen, Bohang He, Tianyu Huang, Zipeng Ye, et al.",
+    "date": "2026-12-12",
+    "venue": "Preprint",
+    "category": "code-actions",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.19550"
+    },
+    "summary": "Uses one teleoperated demonstration per task to initialize a robot program in a reconstructed simulator; a coding agent revises it across layouts, and an LLM distills edits into natural-language skills for an online agent. The vision-only program succeeds on 96% of held-out letter layouts; skills raise the online agent's success from 25% to 70%.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "kinex",
+    "title": "Kinex: One Self-Improving Agent for Every Robot",
+    "authors": "Chenxiao Gao, Rushi Qiang, Haitong Ma, Yizhou Zhao, et al.",
+    "date": "2026-12-08",
+    "venue": "Preprint",
+    "category": "frameworks",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.12448"
+    },
+    "summary": "Self-improving robotics harness with Device, Execution and Skill layers over ROS 2 and a unified world clock, supporting Code-as-Policy and Code-as-Skill distillation. On RoboDojo at the highest reasoning effort it reaches 77.4% zero-shot success at up to 4.8x lower API cost than baseline harnesses; Code-as-Skill raises it to 79.8%.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "roma",
+    "title": "RoMA: VLM as Universal Robot Policy via Environment Scaling",
+    "authors": "Siyuan Hu, Haiwen Diao, Kairui Hu, Weichen Fan, et al.",
+    "date": "2026-11-30",
+    "venue": "Preprint",
+    "category": "open-weight",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.41797",
+      "project": "https://vlm-as-policy.github.io/RoMA",
+      "code": "https://github.com/vlm-as-policy/RoMA"
+    },
+    "summary": "A VLM coding agent synthesizes 5,000 executable simulation environments with verified success checks; post-training Qwen3.8-27B in them yields RoMA-27B, which plans primitive actions without external perception tools. Scaling from 100 to 5,000 environments lifts LIBERO-Pro success from 11.07% to 56.07%; it achieves 76.7% across 30 real-world trials.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "roboarc",
+    "title": "RoboARC: Physical Puzzles for Robotic Manipulation under Spatial Constraints",
+    "authors": "Qineng Wang, Jianwen Lyu, Pingyue Zhang, Reuben Tan, et al.",
+    "date": "2026-11-24",
+    "venue": "Preprint",
+    "category": "controlled",
+    "kind": "benchmark",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.33390",
+      "project": "https://roboarc.embodied-first-exam.ai"
+    },
+    "summary": "Benchmark of 90 physical-puzzle tasks in six spatial-constraint types on three robots in MuJoCo, with Privileged and Standard observation regimes, evaluating seven coding agents and four VLA policies not trained on the tasks. GPT-6 Astra in Codex solves 86% in the Privileged and 43% in the Standard regime; the VLA policies solve none of 18 one-arm puzzles.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "reset",
+    "title": "RESET: One Demonstration, One Verified World, Self-Improved Skills Across Embodiments",
+    "authors": "Zheng Sun, Zhuo Li, Zhihao Li, Hengyi Sim, et al.",
+    "date": "2026-11-24",
+    "venue": "Preprint",
+    "category": "tools-skills",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.31894",
+      "project": "https://zainzh.github.io/RESET/"
+    },
+    "summary": "Rebuilds a contact-rich world and frozen success criterion from one real demonstration, verifies it, then lets a coding agent evolve modular task graphs and skill code, deploying frozen code with zero runtime LLM calls. It reaches 97% average success on unseen layouts in simulation versus 27% for zero-shot code, and 80% of 280 real-robot trials on 4 robots.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "robouniverse-10k",
+    "title": "RoboUniverse-10K: Toward the Scaling Era of Agentic Robotics via Real-to-Sim Environments",
+    "authors": "Jinkun Liu, Yingze Wang, Situ Wang, Deyao Hong, et al.",
+    "date": "2026-11-23",
+    "venue": "Preprint",
+    "category": "controlled",
+    "kind": "benchmark",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.31002",
+      "project": "https://lab.einsia.ai/robo-universe/"
+    },
+    "summary": "10,807 interactive, verifiable physics environments built from real-world videos for coding agents controlling robots, plus the 500-task RoboUniverse-Verified zero-shot benchmark. Frontier models reach 85.8% success versus 2.6% to 10.0% for open-source baselines; fine-tuning Qwen3.6-35B-A3B on about 17K trajectories lifts success from 0.8% to 21.2%.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "armedagent",
+    "title": "When Coding Agents Get Arms: Safety Risks Across the Digital-Physical Boundary",
+    "authors": "Yiming Sun, Mi Zhang",
+    "date": "2026-11-08",
+    "venue": "Preprint",
+    "category": "controlled",
+    "kind": "benchmark",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.11438"
+    },
+    "summary": "ArmedAgent benchmark of 36 tasks in five scenarios covering robustness, malicious use and indirect prompt injection for coding agents performing zero-shot robot control, evaluated in simulation and validated on a physical arm. Testing several frontier models, including GPT-6-Astra, under widely used agent frameworks finds substantial safety risks.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "openrua",
+    "title": "OpenRUA: Robot-Use Agents Are Zero-Shot Visuomotor Policies",
+    "authors": "Zhaoyang Chu, Earl T. Barr, Claire Le Goues, Peter O'Hearn, et al.",
+    "date": "2026-10-01",
+    "venue": "Preprint",
+    "category": "frameworks",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2610.02459",
+      "code": "https://github.com/terminalworld/OpenRUA"
+    },
+    "repo": "terminalworld/OpenRUA",
+    "summary": "Zero-abstraction harness giving off-the-shelf coding agents only terminal access to a robot's native ROS 2 interface, with ROS 2 documentation and basic tools. With Claude Code powered by Claude Opus 5 it achieves 99.0% on CaP-Bench and 87.0% on LIBERO-PRO.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "motormind",
+    "title": "MotorMind: Scaffolding General Vision Language Models for Zero-Shot Robot Manipulation",
+    "authors": "Bingxuan Li, Siqi Song, Yizhuo Wu, Jiarui Yao, et al.",
+    "date": "2026-09-29",
+    "venue": "Preprint",
+    "category": "frameworks",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2609.38078"
+    },
+    "summary": "Robot manipulation harness connecting VLM-proposed mid-level actions to deterministic control and feedback with asynchronous monitoring and background memory updates, without task-specific training, coding agents or grounding tools. It achieves 66.7% on base LIBERO-PRO suites and 53.8% under perturbations, and 95% average success on a real xArm6.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "uni-robot-agent",
+    "title": "Open-RUA/uni-robot-agent",
+    "authors": "Open-RUA",
+    "date": "2026-11-02",
+    "venue": "GitHub",
+    "category": "frameworks",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/Open-RUA/uni-robot-agent"
+    },
+    "repo": "Open-RUA/uni-robot-agent",
+    "summary": "Open-source harness for robot-use agents with Codex and Claude Code runtimes, a Python SDK and a dashboard. Direct mode uses robot tools; Hybrid mode adds a compatible action model such as Pi0.5. Includes a Code as Policy interaction mode and integrations for several robots.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "hebbian-rua",
+    "title": "Hebbian-Robotics/rua",
+    "authors": "Hebbian-Robotics",
+    "date": "2026-11-14",
+    "venue": "GitHub",
+    "category": "frameworks",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/Hebbian-Robotics/rua"
+    },
+    "repo": "Hebbian-Robotics/rua",
+    "summary": "Open-source toolkit for building LLM agents that observe and control robots through typed jobs. Provides Python, TypeScript and Rust SDKs, a simulator, and examples for OpenAI, Claude and Gemini.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "fast-rua",
+    "title": "roboterax/Fast-RUA",
+    "authors": "roboterax",
+    "date": "2026-12-03",
+    "venue": "GitHub",
+    "category": "open-weight",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/roboterax/Fast-RUA",
+      "paper": "https://arxiv.org/abs/2612.06021"
+    },
+    "repo": "roboterax/Fast-RUA",
+    "summary": "Official repository for Fast-RUA: Post-Training a Real-Time Robot-Use Agent. Provides post-training and evaluation code, released SFT datasets and models, and a guide for integrating new robot hardware.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "rax",
+    "title": "robot-agent-exploration/rax",
+    "authors": "robot-agent-exploration",
+    "date": "2026-10-13",
+    "venue": "GitHub",
+    "category": "frameworks",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/robot-agent-exploration/rax",
+      "paper": "https://arxiv.org/abs/2610.22496",
+      "project": "https://robot-agent-exploration.com/"
+    },
+    "repo": "robot-agent-exploration/rax",
+    "summary": "RAX: open-source harness where coding agents act as robot-use agents and self-improve through online exploration. Branches cover LIBERO, LIBERO-PRO, HumanoidArena and DexJoCo, with Codex CLI, Claude Code, DeepSeek Harness and Kimi Code.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "cleanrua",
+    "title": "Agentic-Intelligence-Lab/CleanRUA",
+    "authors": "Agentic-Intelligence-Lab",
+    "date": "2026-11-16",
+    "venue": "GitHub",
+    "category": "frameworks",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/Agentic-Intelligence-Lab/CleanRUA",
+      "project": "https://cleanrua.agentic-intelligence-lab.org/"
+    },
+    "repo": "Agentic-Intelligence-Lab/CleanRUA",
+    "summary": "Single-file, CleanRL-style implementations of robot-use agents, each containing the prompt, tools and interaction loop over Gymnasium environments including RoboDojo, RoboClock, DexJoCo and a real Franka. Algorithms include Direct, CaP, Memory and Adaptive Thinking.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "hud-rua",
+    "title": "hud-evals/rua",
+    "authors": "hud-evals",
+    "date": "2026-11-16",
+    "venue": "GitHub",
+    "category": "frameworks",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/hud-evals/rua"
+    },
+    "repo": "hud-evals/rua",
+    "summary": "Serves a robot simulator as a HUD environment so an LLM can drive it by calling tools, checks each move before it plays, and records state, requests and camera video on a replayable trace. Covers several embodiments including drones and cars.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "desk-harness",
+    "title": "NikeSong/desk-harness",
+    "authors": "NikeSong",
+    "date": "2026-12-13",
+    "venue": "GitHub",
+    "category": "frameworks",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/NikeSong/desk-harness"
+    },
+    "repo": "NikeSong/desk-harness",
+    "summary": "Runtime for an SO-101 desktop arm where a large model reads camera images and calls semantic tools such as locate, pick, place and push, while the harness handles measurement, inverse kinematics, gating and logging. Simulation and real arm share one observation and action contract.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "skyrua",
+    "title": "HexaFuture/SkyRUA",
+    "authors": "HexaFuture",
+    "date": "2026-12-15",
+    "venue": "GitHub",
+    "category": "frameworks",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/HexaFuture/SkyRUA"
+    },
+    "repo": "HexaFuture/SkyRUA",
+    "summary": "Puts the RoboDojo benchmark on a web page so a computer-use agent or a person controls a two-arm robot by typing Python into a code box. Includes demonstrations with the Skydive agent, HTTP access, and support for PiPER-X arms and a Franka Research 3.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "demo2skill",
+    "title": "OrangeRangeAngeNge/Demo2Skill",
+    "authors": "OrangeRangeAngeNge",
+    "date": "2026-09-17",
+    "venue": "GitHub",
+    "category": "tools-skills",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/OrangeRangeAngeNge/Demo2Skill",
+      "project": "https://orangerangeangenge.github.io/Demo2Skill/",
+      "paper": "https://arxiv.org/abs/2611.39453"
+    },
+    "repo": "OrangeRangeAngeNge/Demo2Skill",
+    "summary": "Turns a single monocular human manipulation demonstration video into a physics-verified 3D simulation scene and a dexterous robot hand trajectory, using geometric grounding, articulated Real2Sim reconstruction in MuJoCo, hand tracking and verified trajectory export.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "rua-leaderboards",
+    "title": "Littleor/RUA-Leaderboards",
+    "authors": "Littleor",
+    "date": "2026-12-23",
+    "venue": "GitHub",
+    "category": "leaderboards",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/Littleor/RUA-Leaderboards",
+      "project": "https://leaderboard.ieai.cc/"
+    },
+    "repo": "Littleor/RUA-Leaderboards",
+    "summary": "Leaderboard of robot-use agents on LIBERO, RoboDojo, RoboLab-120 and RoboDojo Real-time, recording which samples each agent passed, with per-sample results, agent traces and 3D replays.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "roboescape",
+    "title": "FudanCVL/RoboEscape",
+    "authors": "FudanCVL",
+    "date": "2026-12-01",
+    "venue": "GitHub",
+    "category": "controlled",
+    "kind": "benchmark",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/FudanCVL/RoboEscape",
+      "project": "https://fudancvl.github.io/robotics/roboescape/"
+    },
+    "repo": "FudanCVL/RoboEscape",
+    "summary": "Generates verifiable multi-room escape rooms for long-horizon robot-use agents; levels are admitted only after a symbolic solver plans them and a reference controller escapes in Isaac Sim. Foundation models drive a mobile manipulator through low-level robot tools; 100 verified levels across five difficulty tiers are released.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "workbench-mobile-home-robot",
+    "title": "Quchaosheng/workbench-mobile-home-robot",
+    "authors": "Quchaosheng",
+    "date": "2026-08-04",
+    "venue": "GitHub",
+    "category": "frameworks",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/Quchaosheng/workbench-mobile-home-robot"
+    },
+    "repo": "Quchaosheng/workbench-mobile-home-robot",
+    "summary": "Robot-use agent platform for mobile home robots: a model proposes one bounded tool call, typed gates decide whether it may run, and an independent verifier decides completion. ACT/VLA policies are optional low-level executors.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "x-harness",
+    "title": "google-research/x-as-policies",
+    "authors": "google-research",
+    "date": "2026-11-08",
+    "venue": "GitHub",
+    "category": "frameworks",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/google-research/x-as-policies",
+      "paper": "https://arxiv.org/abs/2611.34778",
+      "project": "https://google-research.github.io/x-as-policies/"
+    },
+    "repo": "google-research/x-as-policies",
+    "summary": "X-Harness: modular policy-harness framework to evolve, audit and run 16.7-25 Hz policy code over VLAs, 3D tools and motion primitives across eight benchmarks, accompanying a large-scale study of harness design for robot-use agents. Released logs and policies are on Hugging Face.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "making-rua-fast",
+    "title": "fast-rua/making-rua-fast",
+    "authors": "fast-rua",
+    "date": "2026-11-17",
+    "venue": "GitHub",
+    "category": "frameworks",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/fast-rua/making-rua-fast",
+      "post": "https://haoailab.com/blogs/realtime-rua/"
+    },
+    "repo": "fast-rua/making-rua-fast",
+    "summary": "Code behind real-time robot-use agents: a robot API and driver with a 250 Hz control loop and safety limits, a kernel that queues actions while the model thinks, a sandboxed Codex episode harness, a MuJoCo YAM station and a real YAM backend.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "justrua",
+    "title": "ZefanW/JustRUA",
+    "authors": "ZefanW",
+    "date": "2026-11-06",
+    "venue": "GitHub",
+    "category": "controlled",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/ZefanW/JustRUA",
+      "project": "https://zefanw.github.io/JustRUA/"
+    },
+    "repo": "ZefanW/JustRUA",
+    "summary": "Controlled study of GPT-6 Astra robot-use agents on RoboDojo that tests harness designs one at a time. A simple harness raises the score from 29.7 to 50.3 with no learned policy, self-improvement loop or task-specific tuning.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "roboharness",
+    "title": "markli1hoshipu/RoboHarness",
+    "authors": "markli1hoshipu",
+    "date": "2026-07-07",
+    "venue": "GitHub",
+    "category": "frameworks",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/markli1hoshipu/RoboHarness",
+      "project": "https://www.robo-harness.com/"
+    },
+    "repo": "markli1hoshipu/RoboHarness",
+    "summary": "Coding agent harness for long-horizon robot planning: a coding agent serves as planner and policy router over independently developed robot policies, with understanding, memory and evolution skills and a Memory Bridge that handles policy handoffs. The repository currently holds the project website and demonstration media.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "embodied-olympics",
+    "title": "mll-lab-nu/embodied-olympics",
+    "authors": "mll-lab-nu",
+    "date": "2026-12-04",
+    "venue": "GitHub",
+    "category": "leaderboards",
+    "kind": "benchmark",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/mll-lab-nu/embodied-olympics"
+    },
+    "repo": "mll-lab-nu/embodied-olympics",
+    "summary": "Benchmark where coding agents build and keep improving robot control programs in 18 simulated sports, 16 of them in real time, competing against each other across six embodiments. Part of the Embodied First Exam.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "mip",
+    "title": "jianzhou0420/MIP",
+    "authors": "jianzhou0420",
+    "date": "2026-09-17",
+    "venue": "GitHub",
+    "category": "controlled",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/jianzhou0420/MIP",
+      "project": "https://jianzhou0420.github.io/mip/"
+    },
+    "repo": "jianzhou0420/MIP",
+    "summary": "Minimal-Interface Probe in which an off-the-shelf coding agent drives a simulated robot with only observe() and step() tools, zero-shot, on R2R-CE, RxR-CE, HM3D and MP3D ObjectNav and HM-EQA. The best agents reach 83% success on R2R-CE, 89% on RxR-CE and 81% on HM-EQA.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "robo-harness",
+    "title": "AI4Anything-Lab/robo-harness",
+    "authors": "AI4Anything-Lab",
+    "date": "2026-12-01",
+    "venue": "GitHub",
+    "category": "frameworks",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/AI4Anything-Lab/robo-harness"
+    },
+    "repo": "AI4Anything-Lab/robo-harness",
+    "summary": "Embodied agent harness for natural-language robot control, code policies and reusable capabilities. Runs policies in MuJoCo, links each movement to its Python source, checks results independently, and provides a 3D replay lab and a macOS app.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "ai-gets-a-body",
+    "title": "botinfo-ai/ai-gets-a-body",
+    "authors": "botinfo-ai",
+    "date": "2026-12-09",
+    "venue": "GitHub",
+    "category": "controlled",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/botinfo-ai/ai-gets-a-body"
+    },
+    "repo": "botinfo-ai/ai-gets-a-body",
+    "summary": "Gives GPT, Claude and Gemini the same robot body in a MuJoCo simulation and the same written task, beside a no-AI control. Rounds cover a Unitree H2-X humanoid standing and shove recovery and a Unitree Go2 dog running; code, answers and results are published per round. Simulation only.",
+    "added": "2026-12-29"
+  }
+]
