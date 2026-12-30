@@ -5,7 +5,7 @@
 **Robot-use agents are off-the-shelf language-model or coding agents that operate a robot through software interfaces, with no robot-specific training.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-robot-use-agents?color=green)](https://github.com/SajjadPSavoji/awesome-robot-use-agents/commits/main)
-![Entries](https://img.shields.io/badge/entries-99-blue)
+![Entries](https://img.shields.io/badge/entries-101-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -16,7 +16,9 @@ Robot-use agents are off-the-shelf language-model or coding agents that operate 
 
 ## 🔥 Recently Added
 
+- **2026-12-30** · [Game2Sim: Scaling Long-Horizon Environments for Robot-Use Agents](https://github.com/primorLee/Game2Sim) (Controlled studies)
 - **2026-12-30** · [DuoRUA: Full-Duplex Human-Robot Interaction While Acting](https://arxiv.org/abs/2612.46803) (Frameworks)
+- **2026-12-30** · [Roz — An Open-Source Robot-Use Agent](https://github.com/AlvinAi96/Roz) (Frameworks)
 - **2026-12-29** · [SchemaRUA: Bootstrapping and Re-Bootstrapping Motor Skills for Robot-Use Agents](https://arxiv.org/abs/2612.45878) (Tools and skills)
 - **2026-12-29** · [Robota-PD: Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation](https://arxiv.org/abs/2612.46308) (Open-weight models)
 - **2026-12-29** · [Instant-RUA: Less Reasoning through Skill and Program Reuse](https://arxiv.org/abs/2612.46283) (Tools and skills)
@@ -26,8 +28,6 @@ Robot-use agents are off-the-shelf language-model or coding agents that operate 
 - **2026-12-29** · [OmniRUA: A Unified Model for Real-Time and Full-Duplex Robot-Use Agents](https://arxiv.org/abs/2612.45239) (Open-weight models)
 - **2026-12-29** · [ORA: A Controlled Study of Scaffolding and Action Abstraction for Open Robot-Use Agents](https://arxiv.org/abs/2612.45193) (Controlled studies)
 - **2026-12-29** · [GoodRUA: A Practical Recipe for Efficient Post-Training of Robot-Use Agents](https://arxiv.org/abs/2612.44628) (Open-weight models)
-- **2026-12-29** · [SAGE-PhyRUA: Physical Self-Improvement for Precision Manipulation and Force Control](https://arxiv.org/abs/2612.43622) (Tools and skills)
-- **2026-12-29** · [E5prit: Explore, Envision, Execute, Evaluate, and Evolve in 4D for Robot-Use Agents](https://arxiv.org/abs/2612.43366) (Built-in world models)
 
 ## Contents
 
@@ -37,12 +37,12 @@ Robot-use agents are off-the-shelf language-model or coding agents that operate 
 - [🌍 World Models and Environment](#-world-models-and-environment) (8)
   - [Built-in world models](#built-in-world-models) (5)
   - [Verification and simulation](#verification-and-simulation) (3)
-- [📏 Benchmarks](#-benchmarks) (20)
-  - [Controlled studies](#controlled-studies) (16)
+- [📏 Benchmarks](#-benchmarks) (21)
+  - [Controlled studies](#controlled-studies) (17)
   - [Leaderboards](#leaderboards) (4)
-- [⚙️ Systems and Open Models](#-systems-and-open-models) (53)
+- [⚙️ Systems and Open Models](#-systems-and-open-models) (54)
   - [Open-weight models](#open-weight-models) (21)
-  - [Frameworks](#frameworks) (32)
+  - [Frameworks](#frameworks) (33)
 - [Legend](#legend)
 - [How This List Is Maintained](#how-this-list-is-maintained)
 - [Related Lists](#related-lists)
@@ -222,7 +222,12 @@ Robot-use agents are off-the-shelf language-model or coding agents that operate 
 <a id="controlled-studies"></a>
 
 <details>
-<summary><b>Controlled studies (16)</b></summary>
+<summary><b>Controlled studies (17)</b></summary>
+
+- **[Game2Sim: Scaling Long-Horizon Environments for Robot-Use Agents](https://github.com/primorLee/Game2Sim)**  
+  University of Macau; HKUST (Guangzhou); The University of Hong Kong · *GitHub* · 2026-12-30 · `💻 code / results`  
+  [[Code](https://github.com/primorLee/Game2Sim)] [[Project](https://primorlee.github.io/Game2Sim/)] ![GitHub stars](https://img.shields.io/github/stars/primorLee/Game2Sim?style=social)  
+  Turns video games into simulation environments for robot-use agents. It sorts 53 games by the main ability they test and describes one procedure for converting a game into a benchmark. The first example has ten levels adapted from R.E.P.O. One project-page run has a script making 258 tool calls.
 
 - **[Shubham-Rasal/flash-rua-modal](https://github.com/Shubham-Rasal/flash-rua-modal)**  
   Shubham-Rasal · *GitHub* · 2026-12-29 · `💻 code / results`  
@@ -452,7 +457,7 @@ Robot-use agents are off-the-shelf language-model or coding agents that operate 
 <a id="frameworks"></a>
 
 <details>
-<summary><b>Frameworks (32)</b></summary>
+<summary><b>Frameworks (33)</b></summary>
 
 - **[DuoRUA: Full-Duplex Human-Robot Interaction While Acting](https://arxiv.org/abs/2612.46803)**  
   Tsinghua University, Shanghai Jiao Tong University, University of Chinese Academy of Sciences, Fudan University · *Preprint* · 2026-12-29 · `📝 preprint`  
@@ -548,6 +553,11 @@ Robot-use agents are off-the-shelf language-model or coding agents that operate 
   NikeSong · *GitHub* · 2026-12-13 · `💻 code / results`  
   [[Code](https://github.com/NikeSong/desk-harness)] ![GitHub stars](https://img.shields.io/github/stars/NikeSong/desk-harness?style=social)  
   Runtime for an SO-101 desktop arm where a large model reads camera images and calls semantic tools such as locate, pick, place and push, while the harness handles measurement, inverse kinematics, gating and logging. Simulation and real arm share one observation and action contract.
+
+- **[Roz — An Open-Source Robot-Use Agent](https://github.com/AlvinAi96/Roz)**  
+  AlvinAi96 · *GitHub* · 2026-12-10 · `💻 code / results`  
+  [[Code](https://github.com/AlvinAi96/Roz)] ![GitHub stars](https://img.shields.io/github/stars/AlvinAi96/Roz?style=social)  
+  Robot-use agent built on Code as Policies. The model calls perception, planning, manipulation and check tools, or writes short restricted Python programs, to control robots in simulation. It uses no privileged simulator information. Evaluated over 134 episodes on four benchmarks, with 90.0% on LIBERO-PRO and 72.0% on RoboTwin Clean.
 
 - **[Kinex: One Self-Improving Agent for Every Robot](https://arxiv.org/abs/2612.12448)**  
   Chenxiao Gao, Rushi Qiang, Haitong Ma, Yizhou Zhao, et al. · *Preprint* · 2026-12-08 · `📝 preprint`  

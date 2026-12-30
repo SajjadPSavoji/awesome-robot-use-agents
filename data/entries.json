@@ -1592,5 +1592,39 @@
     },
     "summary": "A full-duplex robot-use agent whose speech, hearing and action share one clock and an agenda of steps written by a vision-language model. In simulation with simulated people, announcing the next step raises on-time success after a wrong first choice from 44.0% to 67.8%. It makes the code-driving Fast-RUA interruptible: 44 of 120 changed requests end on time, versus 1.",
     "added": "2026-12-30"
+  },
+  {
+    "id": "roz-open-source-robot-use-agent",
+    "title": "Roz — An Open-Source Robot-Use Agent",
+    "authors": "AlvinAi96",
+    "date": "2026-12-10",
+    "venue": "GitHub",
+    "category": "frameworks",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/AlvinAi96/Roz"
+    },
+    "repo": "AlvinAi96/Roz",
+    "summary": "Robot-use agent built on Code as Policies. The model calls perception, planning, manipulation and check tools, or writes short restricted Python programs, to control robots in simulation. It uses no privileged simulator information. Evaluated over 134 episodes on four benchmarks, with 90.0% on LIBERO-PRO and 72.0% on RoboTwin Clean.",
+    "added": "2026-12-30"
+  },
+  {
+    "id": "game2sim",
+    "title": "Game2Sim: Scaling Long-Horizon Environments for Robot-Use Agents",
+    "authors": "Wenzhen Li, Haojian Huang",
+    "org": "University of Macau; HKUST (Guangzhou); The University of Hong Kong",
+    "date": "2026-12-30",
+    "venue": "GitHub",
+    "category": "controlled",
+    "kind": "benchmark",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/primorLee/Game2Sim",
+      "project": "https://primorlee.github.io/Game2Sim/"
+    },
+    "repo": "primorLee/Game2Sim",
+    "summary": "Turns video games into simulation environments for robot-use agents. It sorts 53 games by the main ability they test and describes one procedure for converting a game into a benchmark. The first example has ten levels adapted from R.E.P.O. One project-page run has a script making 258 tool calls.",
+    "added": "2026-12-30"
   }
 ]
