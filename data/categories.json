@@ -1,0 +1,72 @@
+[
+  {
+    "id": "scaffolding",
+    "title": "Agent Scaffolding",
+    "emoji": "🧰",
+    "blurb": "Interfaces and action abstractions.",
+    "children": [
+      {
+        "id": "code-actions",
+        "title": "Code as actions"
+      },
+      {
+        "id": "tools-skills",
+        "title": "Tools and skills"
+      }
+    ]
+  },
+  {
+    "id": "world-env",
+    "title": "World Models and Environment",
+    "emoji": "🌍",
+    "blurb": "Giving agents grounding and feedback.",
+    "children": [
+      {
+        "id": "built-in-wm",
+        "title": "Built-in world models"
+      },
+      {
+        "id": "verification",
+        "title": "Verification and simulation"
+      }
+    ]
+  },
+  {
+    "id": "evaluation",
+    "title": "Benchmarks",
+    "emoji": "📏",
+    "blurb": "Evaluation of RUAs.",
+    "children": [
+      {
+        "id": "controlled",
+        "title": "Controlled studies"
+      },
+      {
+        "id": "leaderboards",
+        "title": "Leaderboards"
+      }
+    ]
+  },
+  {
+    "id": "systems",
+    "title": "Systems and Open Models",
+    "emoji": "⚙️",
+    "blurb": "Open implementations.",
+    "children": [
+      {
+        "id": "open-weight",
+        "title": "Open-weight models"
+      },
+      {
+        "id": "frameworks",
+        "title": "Frameworks"
+      }
+    ]
+  },
+  {
+    "id": "foundations",
+    "title": "Foundations and Related Fields",
+    "emoji": "📚",
+    "blurb": "Earlier work the field builds on."
+  }
+]

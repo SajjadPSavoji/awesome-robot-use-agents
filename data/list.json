@@ -1,0 +1,21 @@
+{
+  "title": "Awesome Robot-Use Agents",
+  "short": "",
+  "tagline": "Robot-use agents are off-the-shelf language-model or coding agents that operate a robot through software interfaces, with no robot-specific training.",
+  "owner": "SajjadPSavoji",
+  "canon": "awesome-robot-use-agents",
+  "mirror": "",
+  "intro": "Robot-use agents are off-the-shelf language-model or coding agents that operate a robot through software interfaces, with no robot-specific training. They carry over the agent loop of coding and computer-use agents to embodied control. This list tracks the papers, code, benchmarks and critiques that follow. It is rebuilt from [`data/entries.json`](data/entries.json).",
+  "scope": "Entries need to be about robot-use agents or direct groundwork for it.",
+  "updated": "daily",
+  "year": 2026,
+  "author": "Pakdamansavoji, Sajjad",
+  "related": [
+    [
+      "nssmd/awesome-robot-use-agents",
+      "https://github.com/nssmd/awesome-robot-use-agents",
+      "89 stars"
+    ]
+  ],
+  "survey": null
+}
