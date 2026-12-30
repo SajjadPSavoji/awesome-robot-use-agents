@@ -1576,5 +1576,21 @@
     "repo": "MuGuang-L/DualMode-SPF",
     "summary": "Dual-mode proxy in front of one vLLM engine that keeps Fast-RUA-4B-SFT frozen and switches to a recovery LoRA on persistent physical surprise. On LIBERO-PRO, TEST-ALIGNED 35 accuracy rises from 65.7% to 74.3% and 59-episode accuracy from 66.1% to 71.2%, with 0 of 73 tool-call crashes.",
     "added": "2026-12-29"
+  },
+  {
+    "id": "duorua-full-duplex-human-robot-interaction",
+    "title": "DuoRUA: Full-Duplex Human-Robot Interaction While Acting",
+    "authors": "Yicheng Shi, Zhe Wu, Shiyuan Dong, Jianrong Cai, et al.",
+    "org": "Tsinghua University, Shanghai Jiao Tong University, University of Chinese Academy of Sciences, Fudan University",
+    "date": "2026-12-29",
+    "venue": "Preprint",
+    "category": "frameworks",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.46803"
+    },
+    "summary": "A full-duplex robot-use agent whose speech, hearing and action share one clock and an agenda of steps written by a vision-language model. In simulation with simulated people, announcing the next step raises on-time success after a wrong first choice from 44.0% to 67.8%. It makes the code-driving Fast-RUA interruptible: 44 of 120 changed requests end on time, versus 1.",
+    "added": "2026-12-30"
   }
 ]

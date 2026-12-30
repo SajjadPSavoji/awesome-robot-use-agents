@@ -5,7 +5,7 @@
 **Robot-use agents are off-the-shelf language-model or coding agents that operate a robot through software interfaces, with no robot-specific training.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-robot-use-agents?color=green)](https://github.com/SajjadPSavoji/awesome-robot-use-agents/commits/main)
-![Entries](https://img.shields.io/badge/entries-98-blue)
+![Entries](https://img.shields.io/badge/entries-99-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -16,6 +16,7 @@ Robot-use agents are off-the-shelf language-model or coding agents that operate 
 
 ## 🔥 Recently Added
 
+- **2026-12-30** · [DuoRUA: Full-Duplex Human-Robot Interaction While Acting](https://arxiv.org/abs/2612.46803) (Frameworks)
 - **2026-12-29** · [SchemaRUA: Bootstrapping and Re-Bootstrapping Motor Skills for Robot-Use Agents](https://arxiv.org/abs/2612.45878) (Tools and skills)
 - **2026-12-29** · [Robota-PD: Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation](https://arxiv.org/abs/2612.46308) (Open-weight models)
 - **2026-12-29** · [Instant-RUA: Less Reasoning through Skill and Program Reuse](https://arxiv.org/abs/2612.46283) (Tools and skills)
@@ -27,7 +28,6 @@ Robot-use agents are off-the-shelf language-model or coding agents that operate 
 - **2026-12-29** · [GoodRUA: A Practical Recipe for Efficient Post-Training of Robot-Use Agents](https://arxiv.org/abs/2612.44628) (Open-weight models)
 - **2026-12-29** · [SAGE-PhyRUA: Physical Self-Improvement for Precision Manipulation and Force Control](https://arxiv.org/abs/2612.43622) (Tools and skills)
 - **2026-12-29** · [E5prit: Explore, Envision, Execute, Evaluate, and Evolve in 4D for Robot-Use Agents](https://arxiv.org/abs/2612.43366) (Built-in world models)
-- **2026-12-29** · [Breaking High-Confidence Physical Deafness in Fast Robot-Use Agents](https://github.com/MuGuang-L/DualMode-SPF) (Frameworks)
 
 ## Contents
 
@@ -40,9 +40,9 @@ Robot-use agents are off-the-shelf language-model or coding agents that operate 
 - [📏 Benchmarks](#-benchmarks) (20)
   - [Controlled studies](#controlled-studies) (16)
   - [Leaderboards](#leaderboards) (4)
-- [⚙️ Systems and Open Models](#-systems-and-open-models) (52)
+- [⚙️ Systems and Open Models](#-systems-and-open-models) (53)
   - [Open-weight models](#open-weight-models) (21)
-  - [Frameworks](#frameworks) (31)
+  - [Frameworks](#frameworks) (32)
 - [Legend](#legend)
 - [How This List Is Maintained](#how-this-list-is-maintained)
 - [Related Lists](#related-lists)
@@ -452,7 +452,12 @@ Robot-use agents are off-the-shelf language-model or coding agents that operate 
 <a id="frameworks"></a>
 
 <details>
-<summary><b>Frameworks (31)</b></summary>
+<summary><b>Frameworks (32)</b></summary>
+
+- **[DuoRUA: Full-Duplex Human-Robot Interaction While Acting](https://arxiv.org/abs/2612.46803)**  
+  Tsinghua University, Shanghai Jiao Tong University, University of Chinese Academy of Sciences, Fudan University · *Preprint* · 2026-12-29 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.46803)]  
+  A full-duplex robot-use agent whose speech, hearing and action share one clock and an agenda of steps written by a vision-language model. In simulation with simulated people, announcing the next step raises on-time success after a wrong first choice from 44.0% to 67.8%. It makes the code-driving Fast-RUA interruptible: 44 of 120 changed requests end on time, versus 1.
 
 - **[Breaking High-Confidence Physical Deafness in Fast Robot-Use Agents](https://github.com/MuGuang-L/DualMode-SPF)**  
   MuGuang-L · *GitHub* · 2026-12-27 · `💻 code / results`  
