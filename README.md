@@ -5,7 +5,7 @@
 **Robot-use agents are off-the-shelf language-model or coding agents that operate a robot through software interfaces, with no robot-specific training.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-robot-use-agents?color=green)](https://github.com/SajjadPSavoji/awesome-robot-use-agents/commits/main)
-![Entries](https://img.shields.io/badge/entries-92-blue)
+![Entries](https://img.shields.io/badge/entries-98-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -17,6 +17,9 @@ Robot-use agents are off-the-shelf language-model or coding agents that operate 
 ## 🔥 Recently Added
 
 - **2026-12-29** · [SchemaRUA: Bootstrapping and Re-Bootstrapping Motor Skills for Robot-Use Agents](https://arxiv.org/abs/2612.45878) (Tools and skills)
+- **2026-12-29** · [Robota-PD: Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation](https://arxiv.org/abs/2612.46308) (Open-weight models)
+- **2026-12-29** · [Instant-RUA: Less Reasoning through Skill and Program Reuse](https://arxiv.org/abs/2612.46283) (Tools and skills)
+- **2026-12-29** · [Shubham-Rasal/flash-rua-modal](https://github.com/Shubham-Rasal/flash-rua-modal) (Controlled studies)
 - **2026-12-29** · [PodeRUA: Pointing and Coding Turn Small VLMs into Robot-Use Agents](https://arxiv.org/abs/2612.45377) (Open-weight models)
 - **2026-12-29** · [$η_0$-RL Towards General Embodied Intelligence](https://arxiv.org/abs/2612.45317) (Open-weight models)
 - **2026-12-29** · [OmniRUA: A Unified Model for Real-Time and Full-Duplex Robot-Use Agents](https://arxiv.org/abs/2612.45239) (Open-weight models)
@@ -24,25 +27,22 @@ Robot-use agents are off-the-shelf language-model or coding agents that operate 
 - **2026-12-29** · [GoodRUA: A Practical Recipe for Efficient Post-Training of Robot-Use Agents](https://arxiv.org/abs/2612.44628) (Open-weight models)
 - **2026-12-29** · [SAGE-PhyRUA: Physical Self-Improvement for Precision Manipulation and Force Control](https://arxiv.org/abs/2612.43622) (Tools and skills)
 - **2026-12-29** · [E5prit: Explore, Envision, Execute, Evaluate, and Evolve in 4D for Robot-Use Agents](https://arxiv.org/abs/2612.43366) (Built-in world models)
-- **2026-12-29** · [RUA-RSI: Robot-Use Agents That Build Worlds to Recursively Improve Themselves](https://arxiv.org/abs/2612.43061) (Built-in world models)
-- **2026-12-29** · [LazyRUA: Why Plan Again When You Can Act?](https://arxiv.org/abs/2612.42814) (Code as actions)
-- **2026-12-29** · [Uni-MemRSI: Recursive Self-Improvement through Generalizable Memory for Robot-Use Agents](https://arxiv.org/abs/2612.41662) (Tools and skills)
-- **2026-12-29** · [RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents](https://arxiv.org/abs/2612.41437) (Open-weight models)
+- **2026-12-29** · [Breaking High-Confidence Physical Deafness in Fast Robot-Use Agents](https://github.com/MuGuang-L/DualMode-SPF) (Frameworks)
 
 ## Contents
 
-- [🧰 Agent Scaffolding](#-agent-scaffolding) (17)
+- [🧰 Agent Scaffolding](#-agent-scaffolding) (18)
   - [Code as actions](#code-as-actions) (3)
-  - [Tools and skills](#tools-and-skills) (14)
+  - [Tools and skills](#tools-and-skills) (15)
 - [🌍 World Models and Environment](#-world-models-and-environment) (8)
   - [Built-in world models](#built-in-world-models) (5)
   - [Verification and simulation](#verification-and-simulation) (3)
-- [📏 Benchmarks](#-benchmarks) (18)
-  - [Controlled studies](#controlled-studies) (14)
+- [📏 Benchmarks](#-benchmarks) (20)
+  - [Controlled studies](#controlled-studies) (16)
   - [Leaderboards](#leaderboards) (4)
-- [⚙️ Systems and Open Models](#-systems-and-open-models) (49)
-  - [Open-weight models](#open-weight-models) (19)
-  - [Frameworks](#frameworks) (30)
+- [⚙️ Systems and Open Models](#-systems-and-open-models) (52)
+  - [Open-weight models](#open-weight-models) (21)
+  - [Frameworks](#frameworks) (31)
 - [Legend](#legend)
 - [How This List Is Maintained](#how-this-list-is-maintained)
 - [Related Lists](#related-lists)
@@ -78,12 +78,17 @@ Robot-use agents are off-the-shelf language-model or coding agents that operate 
 <a id="tools-and-skills"></a>
 
 <details>
-<summary><b>Tools and skills (14)</b></summary>
+<summary><b>Tools and skills (15)</b></summary>
 
 - **[SchemaRUA: Bootstrapping and Re-Bootstrapping Motor Skills for Robot-Use Agents](https://arxiv.org/abs/2612.45878)**  
   Dongze He, Qianqian Xu, Zitai Wang, Cong Hua, et al. · *Preprint* · 2026-12-29 · `📝 preprint`  
   [[Paper](https://arxiv.org/abs/2612.45878)]  
   Two-timescale framework where a frozen foundation model builds a library of local joint-control programs for quadruped, biped and hexapod robots. Saved programs are tested on calibration walks with no new model calls; a gait is rewritten only when stored skills fail. Passes 951/960 five-phase quadruped trials in simulation.
+
+- **[Instant-RUA: Less Reasoning through Skill and Program Reuse](https://arxiv.org/abs/2612.46283)**  
+  Kangjie Chen, Xiangyu Li, Boyi Sun, Wenxuan Zeng, et al. · *Preprint* · 2026-12-29 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.46283)] [[Code](https://github.com/chenkangjie1123/Instant-RUA)]  
+  Reuses successful programs by aligning each contact independently, and calls a language model when transfer or local repair fails. With a fixed library it reports 4.81x-19.02x speedups over Fast-RUA* across six simulation suites and success rising from 82.6% to 95.9%. On LIBERO it reports 2.70x-32.14x speedups over nine RUA baselines.
 
 - **[SAGE-PhyRUA: Physical Self-Improvement for Precision Manipulation and Force Control](https://arxiv.org/abs/2612.43622)**  
   Wei Xiao, Qi Zhang, Jianan Li, Yunfan Zhang, et al. · *Preprint* · 2026-12-27 · `📝 preprint`  
@@ -217,7 +222,12 @@ Robot-use agents are off-the-shelf language-model or coding agents that operate 
 <a id="controlled-studies"></a>
 
 <details>
-<summary><b>Controlled studies (14)</b></summary>
+<summary><b>Controlled studies (16)</b></summary>
+
+- **[Shubham-Rasal/flash-rua-modal](https://github.com/Shubham-Rasal/flash-rua-modal)**  
+  Shubham-Rasal · *GitHub* · 2026-12-29 · `💻 code / results`  
+  [[Code](https://github.com/Shubham-Rasal/flash-rua-modal)] ![GitHub stars](https://img.shields.io/github/stars/Shubham-Rasal/flash-rua-modal?style=social)  
+  Inference-systems speedups for VLM robot-use agents on Modal H100 GPUs. A five-stage ablation of Qwen2.5-VL-7B-Instruct on robosuite Lift goes from 3/6 successes at 13.073 s per episode to 6/6 at 4.011 s (3.26x). On LIBERO-Spatial, a Tinker-trained Inkling-2-Mini goes from 17/20 to 20/20 at 2.12x. Simulation only.
 
 - **[ORA: A Controlled Study of Scaffolding and Action Abstraction for Open Robot-Use Agents](https://arxiv.org/abs/2612.45193)**  
   Yuanbo Yang, Yulun Wu, Shaoxiong Duan, Quanquan Peng, et al. · *Preprint* · 2026-12-28 · `📝 preprint`  
@@ -228,6 +238,11 @@ Robot-use agents are off-the-shelf language-model or coding agents that operate 
   Yi Zhang, Linseng Zhang, Xiqiao Xiong, Xiang Fan, et al. · *Preprint* · 2026-12-24 · `📝 preprint`  
   [[Paper](https://arxiv.org/abs/2612.41181)]  
   Counterfactual post-grasp branching study of retained versus cleared dialogue in robot-use agents. Clearing dialogue changes overall success by 1.15 points, masking a 44.3-point gain after slips and a 42.0-point loss on intact grasps. Anchor Preemption raises closed-loop success on scheduled slip episodes from 12.1% to 64.3%.
+
+- **[LeowayZC/RUA](https://github.com/LeowayZC/RUA)**  
+  LeowayZC · *GitHub* · 2026-12-23 · `💻 code / results`  
+  [[Code](https://github.com/LeowayZC/RUA)] ![GitHub stars](https://img.shields.io/github/stars/LeowayZC/RUA?style=social)  
+  Robot-use agent experiments with pinned Fast-RUA and PyRUA harnesses and evaluation tools. A LIBERO-PRO paired comparison covers 3 inference setups on 2 hardware types, 1,440 episodes. Fast-RUA-27B-RL success is 84.17% and 82.50% on the two machines, 240 episodes each. Includes still-scene controls for atomic LIBERO skills.
 
 - **[StreamingRUA: Physical Choices Are All You Need for Streaming Robot-Use Agents](https://arxiv.org/abs/2612.37232)**  
   Ruotong Wang · *MultiRobust@AAAI 2027* · 2026-12-22 · `📄 peer-reviewed`  
@@ -325,7 +340,12 @@ Robot-use agents are off-the-shelf language-model or coding agents that operate 
 <a id="open-weight-models"></a>
 
 <details>
-<summary><b>Open-weight models (19)</b></summary>
+<summary><b>Open-weight models (21)</b></summary>
+
+- **[Robota-PD: Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation](https://arxiv.org/abs/2612.46308)**  
+  Peiran Wu, Yunze Liu, Jing Wang, Haonan Ge, et al. · *Preprint* · 2026-12-29 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.46308)] [[Project](https://robota-ai.github.io/robota-pd/)]  
+  Privileged distillation within pure RL, where a frozen teacher from the same VLM family shapes the student through rewards and advantages. Robota-PD-Fast raises low-effort success from 13.3% to 46.3% on LIBERO and from 17.7% to 29.3% on zero-shot RoboDojo. Robota-PD-Lite reaches 72.7% on LIBERO three-suite in 4k+ GPU-hours.
 
 - **[PodeRUA: Pointing and Coding Turn Small VLMs into Robot-Use Agents](https://arxiv.org/abs/2612.45377)**  
   Chongyu Fan, Gaowen Liu, Ramana Rao Kompella, Sijia Liu · *Preprint* · 2026-12-28 · `📝 preprint`  
@@ -346,6 +366,11 @@ Robot-use agents are off-the-shelf language-model or coding agents that operate 
   Jianlei Chang, Weiyu Guo, Xiangyu Xu · *Preprint* · 2026-12-28 · `📝 preprint`  
   [[Paper](https://arxiv.org/abs/2612.44628)]  
   Post-training recipe for robot-use agents using dynamic rollout-budget allocation, corrective on-policy distillation and group-consistent visual augmentation. Against Fast-RUA it raises informative rollout groups from 17.9% to 51.0% with a 3.37x rollout speedup, and reaches 98.50% on LIBERO, 88.12% on LIBERO-PRO and 86.79% on LIBERO-Plus.
+
+- **[RUA-RunUp](https://github.com/JayCheng113/RUA-RunUp)**  
+  JayCheng113 · *GitHub* · 2026-12-26 · `💻 code / results`  
+  [[Code](https://github.com/JayCheng113/RUA-RunUp)] ![GitHub stars](https://img.shields.io/github/stars/JayCheng113/RUA-RunUp?style=social)  
+  Supervised post-training of Qwen3.5-4B on eight A100s. RunUp-4B completed 1,743 of 2,000 simulated LIBERO episodes (87.15%) with thinking disabled, using 10.69 A100 GPU-hours. Averaged 0.692 seconds per decision on a single A100 with vLLM. Model, data and evaluation results released.
 
 - **[RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents](https://arxiv.org/abs/2612.41437)**  
   Zhexuan Xu, Yuchen Yan, Zuojun Li, Ke Cheng, et al. · *Preprint* · 2026-12-24 · `📝 preprint`  
@@ -427,7 +452,12 @@ Robot-use agents are off-the-shelf language-model or coding agents that operate 
 <a id="frameworks"></a>
 
 <details>
-<summary><b>Frameworks (30)</b></summary>
+<summary><b>Frameworks (31)</b></summary>
+
+- **[Breaking High-Confidence Physical Deafness in Fast Robot-Use Agents](https://github.com/MuGuang-L/DualMode-SPF)**  
+  MuGuang-L · *GitHub* · 2026-12-27 · `💻 code / results`  
+  [[Code](https://github.com/MuGuang-L/DualMode-SPF)] ![GitHub stars](https://img.shields.io/github/stars/MuGuang-L/DualMode-SPF?style=social)  
+  Dual-mode proxy in front of one vLLM engine that keeps Fast-RUA-4B-SFT frozen and switches to a recovery LoRA on persistent physical surprise. On LIBERO-PRO, TEST-ALIGNED 35 accuracy rises from 65.7% to 74.3% and 59-episode accuracy from 66.1% to 71.2%, with 0 of 73 tool-call crashes.
 
 - **[What Makes a Good Harness for Robot-Use Agents?](https://arxiv.org/abs/2612.38661)**  
   Hengyi Liu, Jiawei Gu, Linjie Li, Benlin Liu, et al. · *Preprint* · 2026-12-23 · `📝 preprint`  

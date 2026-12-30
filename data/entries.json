@@ -1480,5 +1480,101 @@
     "repo": "botinfo-ai/ai-gets-a-body",
     "summary": "Gives GPT, Claude and Gemini the same robot body in a MuJoCo simulation and the same written task, beside a no-AI control. Rounds cover a Unitree H2-X humanoid standing and shove recovery and a Unitree Go2 dog running; code, answers and results are published per round. Simulation only.",
     "added": "2026-12-29"
+  },
+  {
+    "id": "robota-pd",
+    "title": "Robota-PD: Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation",
+    "authors": "Peiran Wu, Yunze Liu, Jing Wang, Haonan Ge, et al.",
+    "date": "2026-12-29",
+    "venue": "Preprint",
+    "category": "open-weight",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.46308",
+      "project": "https://robota-ai.github.io/robota-pd/"
+    },
+    "summary": "Privileged distillation within pure RL, where a frozen teacher from the same VLM family shapes the student through rewards and advantages. Robota-PD-Fast raises low-effort success from 13.3% to 46.3% on LIBERO and from 17.7% to 29.3% on zero-shot RoboDojo. Robota-PD-Lite reaches 72.7% on LIBERO three-suite in 4k+ GPU-hours.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "instant-rua",
+    "title": "Instant-RUA: Less Reasoning through Skill and Program Reuse",
+    "authors": "Kangjie Chen, Xiangyu Li, Boyi Sun, Wenxuan Zeng, et al.",
+    "date": "2026-12-29",
+    "venue": "Preprint",
+    "category": "tools-skills",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.46283",
+      "code": "https://github.com/chenkangjie1123/Instant-RUA"
+    },
+    "summary": "Reuses successful programs by aligning each contact independently, and calls a language model when transfer or local repair fails. With a fixed library it reports 4.81x-19.02x speedups over Fast-RUA* across six simulation suites and success rising from 82.6% to 95.9%. On LIBERO it reports 2.70x-32.14x speedups over nine RUA baselines.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "leowayzc-rua",
+    "title": "LeowayZC/RUA",
+    "authors": "LeowayZC",
+    "date": "2026-12-23",
+    "venue": "GitHub",
+    "category": "controlled",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/LeowayZC/RUA"
+    },
+    "repo": "LeowayZC/RUA",
+    "summary": "Robot-use agent experiments with pinned Fast-RUA and PyRUA harnesses and evaluation tools. A LIBERO-PRO paired comparison covers 3 inference setups on 2 hardware types, 1,440 episodes. Fast-RUA-27B-RL success is 84.17% and 82.50% on the two machines, 240 episodes each. Includes still-scene controls for atomic LIBERO skills.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "rua-runup",
+    "title": "RUA-RunUp",
+    "authors": "JayCheng113",
+    "date": "2026-12-26",
+    "venue": "GitHub",
+    "category": "open-weight",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/JayCheng113/RUA-RunUp"
+    },
+    "repo": "JayCheng113/RUA-RunUp",
+    "summary": "Supervised post-training of Qwen3.5-4B on eight A100s. RunUp-4B completed 1,743 of 2,000 simulated LIBERO episodes (87.15%) with thinking disabled, using 10.69 A100 GPU-hours. Averaged 0.692 seconds per decision on a single A100 with vLLM. Model, data and evaluation results released.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "flash-rua-modal",
+    "title": "Shubham-Rasal/flash-rua-modal",
+    "authors": "Shubham-Rasal",
+    "date": "2026-12-29",
+    "venue": "GitHub",
+    "category": "controlled",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/Shubham-Rasal/flash-rua-modal"
+    },
+    "repo": "Shubham-Rasal/flash-rua-modal",
+    "summary": "Inference-systems speedups for VLM robot-use agents on Modal H100 GPUs. A five-stage ablation of Qwen2.5-VL-7B-Instruct on robosuite Lift goes from 3/6 successes at 13.073 s per episode to 6/6 at 4.011 s (3.26x). On LIBERO-Spatial, a Tinker-trained Inkling-2-Mini goes from 17/20 to 20/20 at 2.12x. Simulation only.",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "dualmode-spf",
+    "title": "Breaking High-Confidence Physical Deafness in Fast Robot-Use Agents",
+    "authors": "MuGuang-L",
+    "date": "2026-12-27",
+    "venue": "GitHub",
+    "category": "frameworks",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/MuGuang-L/DualMode-SPF"
+    },
+    "repo": "MuGuang-L/DualMode-SPF",
+    "summary": "Dual-mode proxy in front of one vLLM engine that keeps Fast-RUA-4B-SFT frozen and switches to a recovery LoRA on persistent physical surprise. On LIBERO-PRO, TEST-ALIGNED 35 accuracy rises from 65.7% to 74.3% and 59-episode accuracy from 66.1% to 71.2%, with 0 of 73 tool-call crashes.",
+    "added": "2026-12-29"
   }
 ]
