@@ -1709,5 +1709,230 @@
     "repo": "zhl-new-wave/RUA-RunUp",
     "summary": "RunUp-4B is Qwen3.5-4B trained with supervised learning on eight A100 GPUs in three stages, taking 10.69 A100 GPU-hours. It succeeded in 1,743 of 2,000 LIBERO episodes (87.15%) with greedy decoding and thinking disabled. Single-A100 latency was 0.692 seconds per decision with vLLM.",
     "added": "2026-12-31"
+  },
+  {
+    "id": "generalization-under-imperfect-geometry",
+    "title": "Generalization Under Imperfect Geometry: An Empirical Study of LLM-Based Robot Coding Agents",
+    "authors": "Qingxiang Zhu, Junjie Lu, Chuheng Zhang, Yaowei Zheng, et al.",
+    "org": "RobotX-Team, MSRA",
+    "date": "2026-12-31",
+    "venue": "Preprint",
+    "category": "controlled",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.51095"
+    },
+    "summary": "Tests GPT-based code robot-use agents in simulated manipulation with missing or biased target coordinates, four levels of camera translation bias and reduced image resolution. Agents still complete tasks, and models with higher clean success keep higher success under bias. The analysis points to shorter incremental movements with more frequent visual feedback.",
+    "added": "2027-01-01"
+  },
+  {
+    "id": "weight-of-intelligence-woi-rua",
+    "title": "The Weight of Intelligence: How Many Experts Does a Robot Need?",
+    "authors": "Zaijia Yang, Chuanrui Zhang, Dikai Liu, Lu Shi, et al.",
+    "date": "2026-12-31",
+    "venue": "Preprint",
+    "category": "open-weight",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.51082",
+      "code": "https://github.com/NVlabs/USDCraft/tree/woi-rua",
+      "project": "https://nvlabs.github.io/USDCraft/woi-rua/"
+    },
+    "summary": "Records which experts a Mixture-of-Experts model selects while controlling a robot and deletes rarely selected ones without retraining. DeepSeek without two thirds of its experts goes from 57.6% to 56.0% success over 500 simulated episodes, using 51 GB GPU memory. At least half the experts can be deleted across six open models.",
+    "added": "2027-01-01"
+  },
+  {
+    "id": "physical-rsi-gym",
+    "title": "Physical RSI Gym: An Evaluation Framework for Physical Recursive-Self-Improvement",
+    "authors": "Fan Yang, Junsong Wu, Yihui Cai, Chenyang Fu, et al.",
+    "date": "2026-12-31",
+    "venue": "Preprint",
+    "category": "controlled",
+    "kind": "benchmark",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.50975"
+    },
+    "summary": "Framework that integrates seven physical recursive-self-improvement methods and three robotic benchmarks for robot-use agents, with a protocol measuring gain, sustainability and instability. Reports that 66.7% of multi-update trajectories show performance regressions and that forgetting is 2.6 times as prevalent as overfitting.",
+    "added": "2027-01-01"
+  },
+  {
+    "id": "robolesson",
+    "title": "RoboLesson: Closing the Learning Loop for Robot-Use Agents via Adaptive Curricula",
+    "authors": "Rongkang Chen, Yuchen Kang, Ning Zhang, Yu Qiu, et al.",
+    "date": "2026-12-31",
+    "venue": "Preprint",
+    "category": "frameworks",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.50057"
+    },
+    "summary": "Closed-loop system linking weakness diagnosis, on-demand scene generation, model updates and re-evaluation through an adaptive curriculum. Three rounds raise Qwen3.6-35B task success from 16.79% to 64.12% on the authors' embodied task suite in simulation; the curriculum outperforms static curricula across 2B, 27B and 35B Qwen models.",
+    "added": "2027-01-01"
+  },
+  {
+    "id": "stickrua",
+    "title": "StickRUA: From Mind to Humanoid Motion with Stick Figures",
+    "authors": "Liang Qin, Haolin Song, Sen Xu, Delong Li, et al.",
+    "date": "2026-12-31",
+    "venue": "Preprint",
+    "category": "tools-skills",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.50021"
+    },
+    "summary": "A reasoning agent queries scene geometry and writes synchronized stick-figure trajectories for head, pelvis, wrists and ankles, using each stage's outcome to generate the next. A unified policy, StickMimic, executes them. Across six task categories it reaches 91.9% success in simulation versus 56.8% for the strongest baseline, and 83.1% on a physical humanoid.",
+    "added": "2027-01-01"
+  },
+  {
+    "id": "insertharness",
+    "title": "InsertHarness: Active Contact Sensing and Seating Verification for Peg-in-Hole Assembly with a Frozen Robot-Use Agent",
+    "authors": "Yubo Wang, Yunkai Ma, Fengshui Jing",
+    "date": "2026-12-31",
+    "venue": "Preprint",
+    "category": "verification",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.49932"
+    },
+    "summary": "Tool interface letting a frozen vision-language agent probe contact directions and verify seating in peg-in-hole insertion. On 18 new paired simulated starts it met the insertion criteria in 14 cases versus one for tuned fixed admittance. With active verification it confirmed 13 of 14 physical successes (92.9%), up from 3 of 14.",
+    "added": "2027-01-01"
+  },
+  {
+    "id": "recoverscope",
+    "title": "RecoverScope: Physical-State Scoped Skill Recovery for Robot-Use Agents",
+    "authors": "Jiaqi Fan, Xuyu Fan, Rui Xu, Qing Wang, et al.",
+    "date": "2026-12-31",
+    "venue": "Preprint",
+    "category": "tools-skills",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.49571"
+    },
+    "summary": "Two-stage recovery for frozen off-the-shelf VLMs: offline paired replay fits a physical-state scope per skill and freezes a skill library; online, a verifier triggers the best matching skill. On 10 unseen RoboCasa tasks it cuts execution time by 29.6% and tokens by 50.2% versus online VLM repair; 40 of 45 zero-shot real Franka trials completed.",
+    "added": "2027-01-01"
+  },
+  {
+    "id": "neso-flash",
+    "title": "Neso-Flash: Decoupling Thinking and Acting for Fast Robot-Use Agent",
+    "authors": "Pengchong Qiao, Kehan Li, Zesen Cheng, Minghao Zhu, et al.",
+    "org": "MolinX Team",
+    "date": "2026-12-30",
+    "venue": "Preprint",
+    "category": "open-weight",
+    "kind": "paper",
+    "evidence": "preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.49170"
+    },
+    "summary": "A single multimodal policy in which a Thinker agent spawns an Actor subagent for one subtask at a time, trained from Neso-27B with hierarchical reinforcement learning. On LIBERO it gives 4.17× higher action throughput than Neso-27B, 79.1% fewer tokens per action and a 2.18× wall-clock speedup on successful episodes.",
+    "added": "2027-01-01"
+  },
+  {
+    "id": "synsis-streamrua",
+    "title": "synsis/StreamRUA",
+    "authors": "synsis",
+    "date": "2026-12-21",
+    "venue": "GitHub",
+    "category": "frameworks",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/synsis/StreamRUA",
+      "project": "https://synsis.github.io/StreamRUA/"
+    },
+    "repo": "synsis/StreamRUA",
+    "summary": "Full-duplex streaming robot-use agent emitting a line-by-line Robot DSL over SSE, with no privileged simulator state or policy retraining, using DeepSeek-V4.1-Flash-1214. Reports 63.8% (51/80) on LIBERO-PRO, 67.5% on standard LIBERO, 92.0% (23/25) on CaP-Gym RoboSuite 1.5; 290.9 ms post-scan time to first motion.",
+    "added": "2027-01-01"
+  },
+  {
+    "id": "specrua",
+    "title": "LAMDA-effML/SpecRUA",
+    "authors": "LAMDA-effML",
+    "date": "2026-12-09",
+    "venue": "GitHub",
+    "category": "frameworks",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/LAMDA-effML/SpecRUA",
+      "paper": "https://arxiv.org/abs/2612.14929",
+      "post": "https://lamda-effml.github.io/blogs/specrua/"
+    },
+    "repo": "LAMDA-effML/SpecRUA",
+    "summary": "Speculation framework for robot-use agents in which a fast local drafter overlaps speculative work with the target LLM's reasoning and robot execution, while the target commits every physical action. Reports up to 19.0% lower end-to-end latency and up to 20.3% fewer target output tokens with comparable success. Code covers LIBERO-Pro and RoboTwin 2.0.",
+    "added": "2027-01-01"
+  },
+  {
+    "id": "rua-local-llms",
+    "title": "bennytay/rua_local_llms",
+    "authors": "bennytay",
+    "date": "2026-12-17",
+    "venue": "GitHub",
+    "category": "open-weight",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/bennytay/rua_local_llms",
+      "model": "https://huggingface.co/collections/bennytay07/rua-local-llms-6b23e0dbb0b5b510fa301d52"
+    },
+    "repo": "bennytay/rua_local_llms",
+    "summary": "Fine-tunes four open models (270M to 1.5B parameters) to control an SO-101 arm through tool calls, evaluated in simulation on SO-101 tasks, LIBERO and LIBERO-PRO. Qwen3.5 0.8B reaches 99.7% on SO-101, 89.6% on LIBERO-Spatial and 60.2% on PRO Position Spatial; scripted-expert baseline and logs included.",
+    "added": "2027-01-01"
+  },
+  {
+    "id": "sim-so101-robot-use-verifier-first",
+    "title": "RishiMadduluri/robot-use-agent",
+    "authors": "RishiMadduluri",
+    "date": "2026-12-22",
+    "venue": "GitHub",
+    "category": "verification",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/RishiMadduluri/robot-use-agent"
+    },
+    "repo": "RishiMadduluri/robot-use-agent",
+    "summary": "A language model writes code and skills against a robot API for a simulated SO-101 arm in MuJoCo, with programmatic checks after each step and rollback or skill repair on failure. Claude Haiku 5.5 solved 23% of hidden-seed episodes with a single program and 97% with skills, tuned constants and the verifier.",
+    "added": "2027-01-01"
+  },
+  {
+    "id": "kinetic-gym",
+    "title": "semioz/kinetic-gym",
+    "authors": "semioz",
+    "date": "2026-12-30",
+    "venue": "GitHub",
+    "category": "controlled",
+    "kind": "benchmark",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/semioz/kinetic-gym",
+      "post": "https://semioz.com/blog/kinetic-gym/"
+    },
+    "repo": "semioz/kinetic-gym",
+    "summary": "Realtime MuJoCo tasks in which coding agents write their own controllers from RGB cameras and sensors while physics keeps running, scored by the simulator's success verdict. Release has seven task families with eight levels each, generated by agents behind a model-free gate, with pass@k evaluation and report tooling.",
+    "added": "2027-01-01"
+  },
+  {
+    "id": "beaconmind",
+    "title": "XiaohuiChen-personal/en665715-beaconmind",
+    "authors": "Xiaohui Chen",
+    "date": "2026-12-08",
+    "venue": "GitHub",
+    "category": "controlled",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/XiaohuiChen-personal/en665715-beaconmind"
+    },
+    "repo": "XiaohuiChen-personal/en665715-beaconmind",
+    "summary": "Tests whether a ReAct LLM agent with nine deterministic tools can keep a small robot's pose and AprilTag map. In 30 held-out simulated seeds with 2% odometry over-read, trajectory error versus dead reckoning was −2.83 cm for Opus 5.5 and −4.00 cm for Qwen3.8; Gemma 4 was +56.7 cm. Real-car replays included.",
+    "added": "2027-01-01"
   }
 ]

@@ -5,7 +5,7 @@
 **Robot-use agents are off-the-shelf language-model or coding agents that operate a robot through software interfaces, with no robot-specific training.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-robot-use-agents?color=green)](https://github.com/SajjadPSavoji/awesome-robot-use-agents/commits/main)
-![Entries](https://img.shields.io/badge/entries-106-blue)
+![Entries](https://img.shields.io/badge/entries-120-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -16,33 +16,33 @@ Robot-use agents are off-the-shelf language-model or coding agents that operate 
 
 ## 🔥 Recently Added
 
-- **2026-12-31** · [Who Decides the Next Move? Phase-Aware Decision Allocation for Efficient Robot-Use Agents](https://arxiv.org/abs/2612.48877) (Tools and skills)
-- **2026-12-31** · [RoboDB: Retrieval-Augmented Robot In-Context Learning from Internet Demonstrations](https://arxiv.org/abs/2612.48582) (Tools and skills)
-- **2026-12-31** · [RoboMurphy: Benchmarking Closed-Loop Recovery of Robot-Use Agents under Chained Physical Traps](https://arxiv.org/abs/2612.47970) (Controlled studies)
-- **2026-12-31** · [Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies](https://arxiv.org/abs/2612.47935) (Frameworks)
-- **2026-12-31** · [RUA-RunUp](https://github.com/zhl-new-wave/RUA-RunUp) (Open-weight models)
-- **2026-12-30** · [Game2Sim: Scaling Long-Horizon Environments for Robot-Use Agents](https://github.com/primorLee/Game2Sim) (Controlled studies)
-- **2026-12-30** · [DuoRUA: Full-Duplex Human-Robot Interaction While Acting](https://arxiv.org/abs/2612.46803) (Frameworks)
-- **2026-12-30** · [Roz — An Open-Source Robot-Use Agent](https://github.com/AlvinAi96/Roz) (Frameworks)
-- **2026-12-29** · [SchemaRUA: Bootstrapping and Re-Bootstrapping Motor Skills for Robot-Use Agents](https://arxiv.org/abs/2612.45878) (Tools and skills)
-- **2026-12-29** · [Robota-PD: Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation](https://arxiv.org/abs/2612.46308) (Open-weight models)
-- **2026-12-29** · [Instant-RUA: Less Reasoning through Skill and Program Reuse](https://arxiv.org/abs/2612.46283) (Tools and skills)
-- **2026-12-29** · [Shubham-Rasal/flash-rua-modal](https://github.com/Shubham-Rasal/flash-rua-modal) (Controlled studies)
+- **2027-01-01** · [Generalization Under Imperfect Geometry: An Empirical Study of LLM-Based Robot Coding Agents](https://arxiv.org/abs/2612.51095) (Controlled studies)
+- **2027-01-01** · [The Weight of Intelligence: How Many Experts Does a Robot Need?](https://arxiv.org/abs/2612.51082) (Open-weight models)
+- **2027-01-01** · [Physical RSI Gym: An Evaluation Framework for Physical Recursive-Self-Improvement](https://arxiv.org/abs/2612.50975) (Controlled studies)
+- **2027-01-01** · [RoboLesson: Closing the Learning Loop for Robot-Use Agents via Adaptive Curricula](https://arxiv.org/abs/2612.50057) (Frameworks)
+- **2027-01-01** · [StickRUA: From Mind to Humanoid Motion with Stick Figures](https://arxiv.org/abs/2612.50021) (Tools and skills)
+- **2027-01-01** · [InsertHarness: Active Contact Sensing and Seating Verification for Peg-in-Hole Assembly with a Frozen Robot-Use Agent](https://arxiv.org/abs/2612.49932) (Verification and simulation)
+- **2027-01-01** · [RecoverScope: Physical-State Scoped Skill Recovery for Robot-Use Agents](https://arxiv.org/abs/2612.49571) (Tools and skills)
+- **2027-01-01** · [Neso-Flash: Decoupling Thinking and Acting for Fast Robot-Use Agent](https://arxiv.org/abs/2612.49170) (Open-weight models)
+- **2027-01-01** · [semioz/kinetic-gym](https://semioz.com/blog/kinetic-gym/) (Controlled studies)
+- **2027-01-01** · [RishiMadduluri/robot-use-agent](https://github.com/RishiMadduluri/robot-use-agent) (Verification and simulation)
+- **2027-01-01** · [synsis/StreamRUA](https://github.com/synsis/StreamRUA) (Frameworks)
+- **2027-01-01** · [bennytay/rua_local_llms](https://github.com/bennytay/rua_local_llms) (Open-weight models)
 
 ## Contents
 
-- [🧰 Agent Scaffolding](#-agent-scaffolding) (20)
+- [🧰 Agent Scaffolding](#-agent-scaffolding) (22)
   - [Code as actions](#code-as-actions) (3)
-  - [Tools and skills](#tools-and-skills) (17)
-- [🌍 World Models and Environment](#-world-models-and-environment) (8)
+  - [Tools and skills](#tools-and-skills) (19)
+- [🌍 World Models and Environment](#-world-models-and-environment) (10)
   - [Built-in world models](#built-in-world-models) (5)
-  - [Verification and simulation](#verification-and-simulation) (3)
-- [📏 Benchmarks](#-benchmarks) (22)
-  - [Controlled studies](#controlled-studies) (18)
+  - [Verification and simulation](#verification-and-simulation) (5)
+- [📏 Benchmarks](#-benchmarks) (26)
+  - [Controlled studies](#controlled-studies) (22)
   - [Leaderboards](#leaderboards) (4)
-- [⚙️ Systems and Open Models](#-systems-and-open-models) (56)
-  - [Open-weight models](#open-weight-models) (22)
-  - [Frameworks](#frameworks) (34)
+- [⚙️ Systems and Open Models](#-systems-and-open-models) (62)
+  - [Open-weight models](#open-weight-models) (25)
+  - [Frameworks](#frameworks) (37)
 - [Legend](#legend)
 - [How This List Is Maintained](#how-this-list-is-maintained)
 - [Related Lists](#related-lists)
@@ -78,7 +78,17 @@ Robot-use agents are off-the-shelf language-model or coding agents that operate 
 <a id="tools-and-skills"></a>
 
 <details>
-<summary><b>Tools and skills (17)</b></summary>
+<summary><b>Tools and skills (19)</b></summary>
+
+- **[StickRUA: From Mind to Humanoid Motion with Stick Figures](https://arxiv.org/abs/2612.50021)**  
+  Liang Qin, Haolin Song, Sen Xu, Delong Li, et al. · *Preprint* · 2026-12-31 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.50021)]  
+  A reasoning agent queries scene geometry and writes synchronized stick-figure trajectories for head, pelvis, wrists and ankles, using each stage's outcome to generate the next. A unified policy, StickMimic, executes them. Across six task categories it reaches 91.9% success in simulation versus 56.8% for the strongest baseline, and 83.1% on a physical humanoid.
+
+- **[RecoverScope: Physical-State Scoped Skill Recovery for Robot-Use Agents](https://arxiv.org/abs/2612.49571)**  
+  Jiaqi Fan, Xuyu Fan, Rui Xu, Qing Wang, et al. · *Preprint* · 2026-12-31 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.49571)]  
+  Two-stage recovery for frozen off-the-shelf VLMs: offline paired replay fits a physical-state scope per skill and freezes a skill library; online, a verifier triggers the best matching skill. On 10 unseen RoboCasa tasks it cuts execution time by 29.6% and tokens by 50.2% versus online VLM repair; 40 of 45 zero-shot real Franka trials completed.
 
 - **[Who Decides the Next Move? Phase-Aware Decision Allocation for Efficient Robot-Use Agents](https://arxiv.org/abs/2612.48877)**  
   Southwest Jiaotong University · *Preprint* · 2026-12-30 · `📝 preprint`  
@@ -206,7 +216,12 @@ Robot-use agents are off-the-shelf language-model or coding agents that operate 
 <a id="verification-and-simulation"></a>
 
 <details>
-<summary><b>Verification and simulation (3)</b></summary>
+<summary><b>Verification and simulation (5)</b></summary>
+
+- **[InsertHarness: Active Contact Sensing and Seating Verification for Peg-in-Hole Assembly with a Frozen Robot-Use Agent](https://arxiv.org/abs/2612.49932)**  
+  Yubo Wang, Yunkai Ma, Fengshui Jing · *Preprint* · 2026-12-31 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.49932)]  
+  Tool interface letting a frozen vision-language agent probe contact directions and verify seating in peg-in-hole insertion. On 18 new paired simulated starts it met the insertion criteria in 14 cases versus one for tuned fixed admittance. With active verification it confirmed 13 of 14 physical successes (92.9%), up from 3 of 14.
 
 - **[GroundedRUA: Local Physical Grounding for Long-Horizon Robot-Use Agents](https://arxiv.org/abs/2612.41331)**  
   Yuanshuai Li, Yuping Yan, Yunqi Zhao, Jiaqi Cheng, et al. · *Preprint* · 2026-12-24 · `📝 preprint`  
@@ -217,6 +232,11 @@ Robot-use agents are off-the-shelf language-model or coding agents that operate 
   Tianqi Zhu, Jiangtong Wang, Cong Li, Jianliang Mao, et al. · *Preprint* · 2026-12-22 · `📝 preprint`  
   [[Paper](https://arxiv.org/abs/2612.36946)] [[Project](https://vsap-robot.github.io)]  
   An offline agent builds a digital twin from real observations, selects image features and references, and compiles physical models, limits and phase logic into a declarative task specification run by a fixed model predictive controller with a disturbance observer. With task specifications scripted from one human demonstration, it achieves state-of-the-art performance on LIBERO-Dynamic.
+
+- **[RishiMadduluri/robot-use-agent](https://github.com/RishiMadduluri/robot-use-agent)**  
+  RishiMadduluri · *GitHub* · 2026-12-22 · `💻 code / results`  
+  [[Code](https://github.com/RishiMadduluri/robot-use-agent)] ![GitHub stars](https://img.shields.io/github/stars/RishiMadduluri/robot-use-agent?style=social)  
+  A language model writes code and skills against a robot API for a simulated SO-101 arm in MuJoCo, with programmatic checks after each step and rollback or skill repair on failure. Claude Haiku 5.5 solved 23% of hidden-seed episodes with a single program and 97% with skills, tuned constants and the verifier.
 
 - **[Narcissus: Any-Video, Any-Robot Real-to-Sim for Sim-to-Real Agent Evolution](https://arxiv.org/abs/2612.26114)**  
   Jin Cao, Wenkun He, Shixun Huang, Haonan Ge, et al. · *Preprint* · 2026-12-16 · `📝 preprint`  
@@ -232,7 +252,17 @@ Robot-use agents are off-the-shelf language-model or coding agents that operate 
 <a id="controlled-studies"></a>
 
 <details>
-<summary><b>Controlled studies (18)</b></summary>
+<summary><b>Controlled studies (22)</b></summary>
+
+- **[Generalization Under Imperfect Geometry: An Empirical Study of LLM-Based Robot Coding Agents](https://arxiv.org/abs/2612.51095)**  
+  RobotX-Team, MSRA · *Preprint* · 2026-12-31 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.51095)]  
+  Tests GPT-based code robot-use agents in simulated manipulation with missing or biased target coordinates, four levels of camera translation bias and reduced image resolution. Agents still complete tasks, and models with higher clean success keep higher success under bias. The analysis points to shorter incremental movements with more frequent visual feedback.
+
+- **[Physical RSI Gym: An Evaluation Framework for Physical Recursive-Self-Improvement](https://arxiv.org/abs/2612.50975)**  
+  Fan Yang, Junsong Wu, Yihui Cai, Chenyang Fu, et al. · *Preprint* · 2026-12-31 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.50975)]  
+  Framework that integrates seven physical recursive-self-improvement methods and three robotic benchmarks for robot-use agents, with a protocol measuring gain, sustainability and instability. Reports that 66.7% of multi-update trajectories show performance regressions and that forgetting is 2.6 times as prevalent as overfitting.
 
 - **[Game2Sim: Scaling Long-Horizon Environments for Robot-Use Agents](https://github.com/primorLee/Game2Sim)**  
   University of Macau; HKUST (Guangzhou); The University of Hong Kong · *GitHub* · 2026-12-30 · `💻 code / results`  
@@ -243,6 +273,11 @@ Robot-use agents are off-the-shelf language-model or coding agents that operate 
   Fudan University, Meituan · *Preprint* · 2026-12-30 · `📝 preprint`  
   [[Paper](https://arxiv.org/abs/2612.47970)] [[Code](https://github.com/FudanCVL/RoboMurphy)] [[Project](https://FudanCVL.github.io/robotics/robomurphy/)] ![GitHub stars](https://img.shields.io/github/stars/FudanCVL/RoboMurphy?style=social)  
   Benchmark of 101 bimanual tabletop tasks and 202 scenes in Isaac Sim 5.1. Each pairs one to four chained physical traps with a trap-free counterfactual. Five models were evaluated over 886 episodes. Across the four full-suite models, mean Trap success falls from 64.4% on single-trap Easy tasks to 27.0% on four-trap Pro tasks, averaging 45.5% overall.
+
+- **[semioz/kinetic-gym](https://semioz.com/blog/kinetic-gym/)**  
+  semioz · *GitHub* · 2026-12-30 · `💻 code / results`  
+  [[Post](https://semioz.com/blog/kinetic-gym/)] [[Code](https://github.com/semioz/kinetic-gym)] ![GitHub stars](https://img.shields.io/github/stars/semioz/kinetic-gym?style=social)  
+  Realtime MuJoCo tasks in which coding agents write their own controllers from RGB cameras and sensors while physics keeps running, scored by the simulator's success verdict. Release has seven task families with eight levels each, generated by agents behind a model-free gate, with pass@k evaluation and report tooling.
 
 - **[Shubham-Rasal/flash-rua-modal](https://github.com/Shubham-Rasal/flash-rua-modal)**  
   Shubham-Rasal · *GitHub* · 2026-12-29 · `💻 code / results`  
@@ -293,6 +328,11 @@ Robot-use agents are off-the-shelf language-model or coding agents that operate 
   botinfo-ai · *GitHub* · 2026-12-09 · `💻 code / results`  
   [[Code](https://github.com/botinfo-ai/ai-gets-a-body)] ![GitHub stars](https://img.shields.io/github/stars/botinfo-ai/ai-gets-a-body?style=social)  
   Gives GPT, Claude and Gemini the same robot body in a MuJoCo simulation and the same written task, beside a no-AI control. Rounds cover a Unitree H2-X humanoid standing and shove recovery and a Unitree Go2 dog running; code, answers and results are published per round. Simulation only.
+
+- **[XiaohuiChen-personal/en665715-beaconmind](https://github.com/XiaohuiChen-personal/en665715-beaconmind)**  
+  Xiaohui Chen · *GitHub* · 2026-12-08 · `💻 code / results`  
+  [[Code](https://github.com/XiaohuiChen-personal/en665715-beaconmind)] ![GitHub stars](https://img.shields.io/github/stars/XiaohuiChen-personal/en665715-beaconmind?style=social)  
+  Tests whether a ReAct LLM agent with nine deterministic tools can keep a small robot's pose and AprilTag map. In 30 held-out simulated seeds with 2% odometry over-read, trajectory error versus dead reckoning was −2.83 cm for Opus 5.5 and −4.00 cm for Qwen3.8; Gemma 4 was +56.7 cm. Real-car replays included.
 
 - **[FudanCVL/RoboEscape](https://github.com/FudanCVL/RoboEscape)**  
   FudanCVL · *GitHub* · 2026-12-01 · `💻 code / results`  
@@ -360,7 +400,17 @@ Robot-use agents are off-the-shelf language-model or coding agents that operate 
 <a id="open-weight-models"></a>
 
 <details>
-<summary><b>Open-weight models (22)</b></summary>
+<summary><b>Open-weight models (25)</b></summary>
+
+- **[The Weight of Intelligence: How Many Experts Does a Robot Need?](https://arxiv.org/abs/2612.51082)**  
+  Zaijia Yang, Chuanrui Zhang, Dikai Liu, Lu Shi, et al. · *Preprint* · 2026-12-31 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.51082)] [[Code](https://github.com/NVlabs/USDCraft/tree/woi-rua)] [[Project](https://nvlabs.github.io/USDCraft/woi-rua/)]  
+  Records which experts a Mixture-of-Experts model selects while controlling a robot and deletes rarely selected ones without retraining. DeepSeek without two thirds of its experts goes from 57.6% to 56.0% success over 500 simulated episodes, using 51 GB GPU memory. At least half the experts can be deleted across six open models.
+
+- **[Neso-Flash: Decoupling Thinking and Acting for Fast Robot-Use Agent](https://arxiv.org/abs/2612.49170)**  
+  MolinX Team · *Preprint* · 2026-12-30 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.49170)]  
+  A single multimodal policy in which a Thinker agent spawns an Actor subagent for one subtask at a time, trained from Neso-27B with hierarchical reinforcement learning. On LIBERO it gives 4.17× higher action throughput than Neso-27B, 79.1% fewer tokens per action and a 2.18× wall-clock speedup on successful episodes.
 
 - **[Robota-PD: Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation](https://arxiv.org/abs/2612.46308)**  
   Peiran Wu, Yunze Liu, Jing Wang, Haonan Ge, et al. · *Preprint* · 2026-12-29 · `📝 preprint`  
@@ -432,6 +482,11 @@ Robot-use agents are off-the-shelf language-model or coding agents that operate 
   [[Paper](https://arxiv.org/abs/2612.28879)] [[Code](https://github.com/WZDTHU/NativeRUA)]  
   Open-weight VLM post-trained to write executable Python subgoals from RGB views and robot state, with 2D-to-3D anchor lifting, guarded execution and state-versioned memory, via continual pre-training, SFT and iterative online RL. Native-RUA-9B reaches 51.3% on RoboDojo, 55.6% on randomized RoboTwin 2.0 and 84.4% mean across LIBERO, LIBERO-PRO and LIBERO-Plus.
 
+- **[bennytay/rua_local_llms](https://github.com/bennytay/rua_local_llms)**  
+  bennytay · *GitHub* · 2026-12-17 · `💻 code / results`  
+  [[Code](https://github.com/bennytay/rua_local_llms)] [[Model](https://huggingface.co/collections/bennytay07/rua-local-llms-6b23e0dbb0b5b510fa301d52)] ![GitHub stars](https://img.shields.io/github/stars/bennytay/rua_local_llms?style=social)  
+  Fine-tunes four open models (270M to 1.5B parameters) to control an SO-101 arm through tool calls, evaluated in simulation on SO-101 tasks, LIBERO and LIBERO-PRO. Qwen3.5 0.8B reaches 99.7% on SO-101, 89.6% on LIBERO-Spatial and 60.2% on PRO Position Spatial; scripted-expert baseline and logs included.
+
 - **[Scaling Native Robot Use in Foundation Models from Pre-Training to Real-Time Deployment](https://arxiv.org/abs/2612.22941)**  
   Manyuan Zhang, Pingrui Zhang, Jinjia Lin, Guanglu Wan, et al. · *Preprint* · 2026-12-14 · `📝 preprint`  
   [[Paper](https://arxiv.org/abs/2612.22941)] [[Code](https://github.com/manyuan97/spar)]  
@@ -477,7 +532,12 @@ Robot-use agents are off-the-shelf language-model or coding agents that operate 
 <a id="frameworks"></a>
 
 <details>
-<summary><b>Frameworks (34)</b></summary>
+<summary><b>Frameworks (37)</b></summary>
+
+- **[RoboLesson: Closing the Learning Loop for Robot-Use Agents via Adaptive Curricula](https://arxiv.org/abs/2612.50057)**  
+  Rongkang Chen, Yuchen Kang, Ning Zhang, Yu Qiu, et al. · *Preprint* · 2026-12-31 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.50057)]  
+  Closed-loop system linking weakness diagnosis, on-demand scene generation, model updates and re-evaluation through an adaptive curriculum. Three rounds raise Qwen3.6-35B task success from 16.79% to 64.12% on the authors' embodied task suite in simulation; the curriculum outperforms static curricula across 2B, 27B and 35B Qwen models.
 
 - **[Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies](https://arxiv.org/abs/2612.47935)**  
   Weifeng Lin, Xuecheng Wu, Ruiqi Yan, Chaojun Ni, et al. · *Preprint* · 2026-12-30 · `📝 preprint`  
@@ -523,6 +583,11 @@ Robot-use agents are off-the-shelf language-model or coding agents that operate 
   Yixiang Zhu, Chenxi Xu, Jiangtao Xu, Yusong Hu, et al. · *Preprint* · 2026-12-21 · `📝 preprint`  
   [[Paper](https://arxiv.org/abs/2612.34811)] [[Code](https://github.com/boss-server-ops/LiveRUA)] [[Model](https://huggingface.co/heart666888/LiveRUA-JoyAI-VL-8B-LoRA)] ![GitHub stars](https://img.shields.io/github/stars/boss-server-ops/LiveRUA?style=social)  
   Asynchronous three-loop framework pairing any frozen planner with a frozen-vision LoRA telemetry monitor and a 20-30 Hz soft-settle harness, so robot-use agents react to disturbances and speech. On 40 LIBERO-Live tasks it holds 0.0% false-positive rate; it transfers zero-shot to 42 RoboDojo tasks and reaches 100% interrupt success over 90 real-robot trials.
+
+- **[synsis/StreamRUA](https://github.com/synsis/StreamRUA)**  
+  synsis · *GitHub* · 2026-12-21 · `💻 code / results`  
+  [[Code](https://github.com/synsis/StreamRUA)] [[Project](https://synsis.github.io/StreamRUA/)] ![GitHub stars](https://img.shields.io/github/stars/synsis/StreamRUA?style=social)  
+  Full-duplex streaming robot-use agent emitting a line-by-line Robot DSL over SSE, with no privileged simulator state or policy retraining, using DeepSeek-V4.1-Flash-1214. Reports 63.8% (51/80) on LIBERO-PRO, 67.5% on standard LIBERO, 92.0% (23/25) on CaP-Gym RoboSuite 1.5; 290.9 ms post-scan time to first motion.
 
 - **[From Episodic to Continual Robot-Use Agents for Long-Horizon Mobile Manipulation](https://arxiv.org/abs/2612.31068)**  
   Chenxin Ma, Xin Liu, Hao Jing, Zhihao Zhang, et al. · *Preprint* · 2026-12-18 · `📝 preprint`  
@@ -583,6 +648,11 @@ Robot-use agents are off-the-shelf language-model or coding agents that operate 
   AlvinAi96 · *GitHub* · 2026-12-10 · `💻 code / results`  
   [[Code](https://github.com/AlvinAi96/Roz)] ![GitHub stars](https://img.shields.io/github/stars/AlvinAi96/Roz?style=social)  
   Robot-use agent built on Code as Policies. The model calls perception, planning, manipulation and check tools, or writes short restricted Python programs, to control robots in simulation. It uses no privileged simulator information. Evaluated over 134 episodes on four benchmarks, with 90.0% on LIBERO-PRO and 72.0% on RoboTwin Clean.
+
+- **[LAMDA-effML/SpecRUA](https://arxiv.org/abs/2612.14929)**  
+  LAMDA-effML · *GitHub* · 2026-12-09 · `💻 code / results`  
+  [[Paper](https://arxiv.org/abs/2612.14929)] [[Post](https://lamda-effml.github.io/blogs/specrua/)] [[Code](https://github.com/LAMDA-effML/SpecRUA)] ![GitHub stars](https://img.shields.io/github/stars/LAMDA-effML/SpecRUA?style=social)  
+  Speculation framework for robot-use agents in which a fast local drafter overlaps speculative work with the target LLM's reasoning and robot execution, while the target commits every physical action. Reports up to 19.0% lower end-to-end latency and up to 20.3% fewer target output tokens with comparable success. Code covers LIBERO-Pro and RoboTwin 2.0.
 
 - **[Kinex: One Self-Improving Agent for Every Robot](https://arxiv.org/abs/2612.12448)**  
   Chenxiao Gao, Rushi Qiang, Haitong Ma, Yizhou Zhao, et al. · *Preprint* · 2026-12-08 · `📝 preprint`  
