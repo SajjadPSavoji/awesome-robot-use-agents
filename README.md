@@ -5,7 +5,7 @@
 **Robot-use agents are off-the-shelf language-model or coding agents that operate a robot through software interfaces, with no robot-specific training.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-robot-use-agents?color=green)](https://github.com/SajjadPSavoji/awesome-robot-use-agents/commits/main)
-![Entries](https://img.shields.io/badge/entries-120-blue)
+![Entries](https://img.shields.io/badge/entries-121-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -16,6 +16,7 @@ Robot-use agents are off-the-shelf language-model or coding agents that operate 
 
 ## 🔥 Recently Added
 
+- **2027-01-02** · [ActAhead: A System-Level Full-Duplex Robot-Use Agent (RUA)](https://github.com/thr-0731/ActAhead) (Frameworks)
 - **2027-01-01** · [Generalization Under Imperfect Geometry: An Empirical Study of LLM-Based Robot Coding Agents](https://arxiv.org/abs/2612.51095) (Controlled studies)
 - **2027-01-01** · [The Weight of Intelligence: How Many Experts Does a Robot Need?](https://arxiv.org/abs/2612.51082) (Open-weight models)
 - **2027-01-01** · [Physical RSI Gym: An Evaluation Framework for Physical Recursive-Self-Improvement](https://arxiv.org/abs/2612.50975) (Controlled studies)
@@ -27,7 +28,6 @@ Robot-use agents are off-the-shelf language-model or coding agents that operate 
 - **2027-01-01** · [semioz/kinetic-gym](https://semioz.com/blog/kinetic-gym/) (Controlled studies)
 - **2027-01-01** · [RishiMadduluri/robot-use-agent](https://github.com/RishiMadduluri/robot-use-agent) (Verification and simulation)
 - **2027-01-01** · [synsis/StreamRUA](https://github.com/synsis/StreamRUA) (Frameworks)
-- **2027-01-01** · [bennytay/rua_local_llms](https://github.com/bennytay/rua_local_llms) (Open-weight models)
 
 ## Contents
 
@@ -40,9 +40,9 @@ Robot-use agents are off-the-shelf language-model or coding agents that operate 
 - [📏 Benchmarks](#-benchmarks) (26)
   - [Controlled studies](#controlled-studies) (22)
   - [Leaderboards](#leaderboards) (4)
-- [⚙️ Systems and Open Models](#-systems-and-open-models) (62)
+- [⚙️ Systems and Open Models](#-systems-and-open-models) (63)
   - [Open-weight models](#open-weight-models) (25)
-  - [Frameworks](#frameworks) (37)
+  - [Frameworks](#frameworks) (38)
 - [Legend](#legend)
 - [How This List Is Maintained](#how-this-list-is-maintained)
 - [Related Lists](#related-lists)
@@ -532,7 +532,7 @@ Robot-use agents are off-the-shelf language-model or coding agents that operate 
 <a id="frameworks"></a>
 
 <details>
-<summary><b>Frameworks (37)</b></summary>
+<summary><b>Frameworks (38)</b></summary>
 
 - **[RoboLesson: Closing the Learning Loop for Robot-Use Agents via Adaptive Curricula](https://arxiv.org/abs/2612.50057)**  
   Rongkang Chen, Yuchen Kang, Ning Zhang, Yu Qiu, et al. · *Preprint* · 2026-12-31 · `📝 preprint`  
@@ -543,6 +543,11 @@ Robot-use agents are off-the-shelf language-model or coding agents that operate 
   Weifeng Lin, Xuecheng Wu, Ruiqi Yan, Chaojun Ni, et al. · *Preprint* · 2026-12-30 · `📝 preprint`  
   [[Paper](https://arxiv.org/abs/2612.47935)]  
   Hierarchical robot-use agent pairing a fast world-action model (ReflexWAM) with a slow VLM-driven 3D-grounded branch, plus a two-VLM wrapper and offline co-evolution. On RoboDojo, Reflex-RUA-Turbo reaches 80.1% success and an 83.5 progress score, cutting API cost by 86.9% over RoboProbe and by 31.9% over HexaShell.
+
+- **[ActAhead: A System-Level Full-Duplex Robot-Use Agent (RUA)](https://github.com/thr-0731/ActAhead)**  
+  thr-0731 · *GitHub* · 2026-12-30 · `💻 code / results`  
+  [[Code](https://github.com/thr-0731/ActAhead)] ![GitHub stars](https://img.shields.io/github/stars/thr-0731/ActAhead?style=social)  
+  Robot-use agent runtime where perceiving, planning and acting run concurrently. Reversible steps start early. Irreversible steps, such as opening the hand, wait for a check. Reports 25.7% less time on undisturbed tasks solved by both systems, and success of 43% → 89% when objects are moved. Pause falls from 0.71 s to 0.05 s. Setting: LIBERO simulator.
 
 - **[DuoRUA: Full-Duplex Human-Robot Interaction While Acting](https://arxiv.org/abs/2612.46803)**  
   Tsinghua University, Shanghai Jiao Tong University, University of Chinese Academy of Sciences, Fudan University · *Preprint* · 2026-12-29 · `📝 preprint`  

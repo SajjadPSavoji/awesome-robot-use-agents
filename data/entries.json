@@ -1934,5 +1934,21 @@
     "repo": "XiaohuiChen-personal/en665715-beaconmind",
     "summary": "Tests whether a ReAct LLM agent with nine deterministic tools can keep a small robot's pose and AprilTag map. In 30 held-out simulated seeds with 2% odometry over-read, trajectory error versus dead reckoning was −2.83 cm for Opus 5.5 and −4.00 cm for Qwen3.8; Gemma 4 was +56.7 cm. Real-car replays included.",
     "added": "2027-01-01"
+  },
+  {
+    "id": "actahead",
+    "title": "ActAhead: A System-Level Full-Duplex Robot-Use Agent (RUA)",
+    "authors": "thr-0731",
+    "date": "2026-12-30",
+    "venue": "GitHub",
+    "category": "frameworks",
+    "kind": "repo",
+    "evidence": "code",
+    "links": {
+      "code": "https://github.com/thr-0731/ActAhead"
+    },
+    "repo": "thr-0731/ActAhead",
+    "summary": "Robot-use agent runtime where perceiving, planning and acting run concurrently. Reversible steps start early. Irreversible steps, such as opening the hand, wait for a check. Reports 25.7% less time on undisturbed tasks solved by both systems, and success of 43% → 89% when objects are moved. Pause falls from 0.71 s to 0.05 s. Setting: LIBERO simulator.",
+    "added": "2027-01-02"
   }
 ]
